@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "week 51"
+title: "january 2027"
 lang: en
-ref: w51-digest
+ref: 27-01-digest
 article: true
-categories: [monday digest]
+categories: [monthly digest]
 ---
 
 ## Muse, meta's AI agent
