@@ -52,8 +52,8 @@
       <nav class="main-nav" aria-label="Navigazione principale">
         <a href="{{ '/whoami.html' | relative_url }}" data-lang-text="it">whoami?</a>
         <a href="{{ '/whoami.html' | relative_url }}" data-lang-text="en" class="hidden">whoami?</a>
-		<a href="{{ '/manifesto_it.html' | relative_url }}" data-lang-text="it">manifesto</a>
-		<a href="{{ '/manifesto_en.html' | relative_url }}" data-lang-text="en" class="hidden">manifesto</a>
+<a href="{{ '/manifesto_it.html' | relative_url }}" data-lang-text="it">manifesto</a>
+<a href="{{ '/manifesto_en.html' | relative_url }}" data-lang-text="en" class="hidden">manifesto</a>
       </nav>
     </div>
 
@@ -111,7 +111,7 @@
         <div class="post-grid" id="post-grid-it" data-lang-text="it">
           {% for post in site.posts %}
             {% if post.lang == 'it' %}
-            <a href="{{ post.url | relative_url }}" class="post-card post-card-hidden">
+            <a href="{{ post.url | relative_url }}" class="post-card post-card-hidden{% if post.categories contains 'monday digest' %} post-card-digest{% endif %}">
               <span class="post-card-title">{{ post.title }}</span>
               <span class="post-card-categories">
                 {% for category in post.categories %}
@@ -127,7 +127,7 @@
         <div class="post-grid hidden" id="post-grid-en" data-lang-text="en">
           {% for post in site.posts %}
             {% if post.lang == 'en' %}
-            <a href="{{ post.url | relative_url }}" class="post-card post-card-hidden">
+            <a href="{{ post.url | relative_url }}" class="post-card post-card-hidden{% if post.categories contains 'monday digest' %} post-card-digest{% endif %}">
               <span class="post-card-title">{{ post.title }}</span>
               <span class="post-card-categories">
                 {% for category in post.categories %}
