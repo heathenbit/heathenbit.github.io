@@ -18,4 +18,12 @@ defaults:
       type: "posts"
     values:
       layout: post
+
 theme: null
+
+exclude:
+  - serve.bat
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle

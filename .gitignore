@@ -1,1 +1,15 @@
 **/desktop.ini
+
+# Jekyll locale
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Bundler
+Gemfile.lock
+.bundle/
+vendor/
+
+# Script locale
+serve.bat
