@@ -59,8 +59,6 @@ html[data-theme="dark"] {
   --cyan: #22d3ee;
   --cyan-soft: #a5f3fc;
   --cyan-dim: #0e7490;
-  --cyan-glow-strong: rgba(34, 211, 238, 0.55);
-  --cyan-glow-faint: rgba(34, 211, 238, 0.10);
 
   --link: #a8ffc6;
   --link-hover: #eaffef;
@@ -99,8 +97,6 @@ html[data-theme="light"] {
   --cyan: #0891b2;
   --cyan-soft: #155e75;
   --cyan-dim: #cffafe;
-  --cyan-glow-strong: rgba(8, 145, 178, 0.25);
-  --cyan-glow-faint: rgba(8, 145, 178, 0.05);
 
   --link: #1a7f37;
   --link-hover: #0f5c28;
@@ -669,20 +665,6 @@ html[data-theme="light"] .theme-icon-moon {
   text-shadow:
     0 0 6px var(--glow-strong),
     0 0 18px var(--glow-faint);
-}
-
-/* Non-digest cards (how-to, riflessioni): cyan title, home list only */
-.post-card:not(.post-card-digest) .post-card-title {
-  color: var(--cyan);
-  transition: color 0.15s ease, text-shadow 0.15s ease;
-}
-
-.post-card:not(.post-card-digest):hover .post-card-title,
-.post-card:not(.post-card-digest):focus-visible .post-card-title {
-  color: var(--cyan-soft);
-  text-shadow:
-    0 0 6px var(--cyan-glow-strong),
-    0 0 18px var(--cyan-glow-faint);
 }
 
 .post-card-categories {
