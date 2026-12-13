@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/assets/theme.js"></script>
+  <title>tailscale, una vpn privata e il furto dei cookie di sessione — ./HeathenBit</title>
+  <meta name="description" content="Mitigare la raccolta di dati da parte dei GAFAM, trovare alternative valide ai software mainstream, privacy, controllo e cifratura.
+Mitigating data collection by GAFAM, finding viable alternatives to mainstream software, privacy, control and encryption.">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+
+<body data-is-post="true" data-page-lang="it">
+  <div class="top-controls">
+    <div class="language-switch">
+      <div class="language-switch-inner" role="group" aria-label="Selezione lingua">
+        <button type="button" class="lang-button" data-lang="it">IT</button>
+        <button type="button" class="lang-button" data-lang="en">EN</button>
+      </div>
+    </div>
+
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambia tema / Toggle theme" aria-pressed="false">
+      <span class="theme-icon theme-icon-sun" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path>
+          <path d="M12 20v2"></path>
+          <path d="M4.93 4.93l1.41 1.41"></path>
+          <path d="M17.66 17.66l1.41 1.41"></path>
+          <path d="M2 12h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="M6.34 17.66l-1.41 1.41"></path>
+          <path d="M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+      </span>
+      <span class="theme-icon theme-icon-moon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </span>
+    </button>
+  </div>
+
+  <div class="page">
+
+    <div class="topbar topbar-compact">
+      <nav class="main-nav" aria-label="Navigazione principale">
+  
+  <a href="/manifesto_it.html" data-lang-text="it">manifesto</a>
+  
+  <a href="/whoami.html" data-lang-text="it">whoami?</a>
+  <a href="/index.html" data-lang-text="it">cd ~</a>
+
+  
+  <a href="/manifesto_en.html" data-lang-text="en" class="hidden">manifesto</a>
+  
+  <a href="/whoami.html" data-lang-text="en" class="hidden">whoami?</a>
+  <a href="/index.html" data-lang-text="en" class="hidden">cd ~</a>
+</nav>
+    </div>
+
+    <main>
+      
+      <section class="posts-section">
+        <h1 class="post-title">
+          <a href="/articles/2024/10/02/tailscale_it/">
+            tailscale, una vpn privata e il furto dei cookie di sessione
+          </a>
+        </h1>
+
+        
+        <div class="post-card-categories">
+          
+            <span class="post-card-category">tailscale</span>
+          
+            <span class="post-card-category">android</span>
+          
+            <span class="post-card-category">PC</span>
+          
+        </div>
+        
+
+        <div class="post-content">
+          <article class="post">
+  <header class="post-header">
+    <p class="post-meta">
+      2024-10-02
+    </p>
+  </header>
+
+  <div class="post-content">
+    <h2 id="limite-di-sicurezza-degli-account-google">limite di sicurezza degli account google</h2>
+
+<p>stasera ho imparato che il meccanismo di sessione basato sui cookie di google ha un limite di sicurezza strutturale: un attaccante può accedere a un account google semplicemente importando in un browser i cookie di sessione del proprietario dell’account, senza bisogno di password né di verifica in due passaggi.</p>
+
+<p>per ottenere tali cookie è necessario che la vittima sia già infetta: basta che il malware sia progettato per esportare verso un server esterno o un indirizzo di posta elettronica i dati della vittima, in questo caso i cookie memorizzati sul PC dai vari browser.</p>
+
+<p>una volta che l’attaccante dispone di tali dati, gli sarà sufficiente importarli sulla propria macchina, fare refresh [F5] sul proprio browser e magicamente sarà loggato all’interno dell’account della vittima. questa tecnica è conosciuta come session hijacking. alcuni malware sfruttano inoltre un endpoint non documentato di google, chiamato multilogin, per rigenerare cookie già scaduti, e in questo modo l’accesso può persistere anche dopo un cambio di password.</p>
+
+<h2 id="nostalgia-canaglia">nostalgia canaglia</h2>
+
+<p>c’è stato un tempo in cui tenevo <a href="http://web.archive.org/web/20081216032134/http://www.deviantdark.altervista.org/" target="_blank">un blog nerd</a>.
+avevo iniziato da qualche tempo a usare macchine con GNU/Linux e mi ero appassionato a tutte quelle diatribe rispetto al software libero. mi ero trasformato in un testimone di geova ma con connotati di gran lunga meno spirituali.</p>
+
+<p>e ogni volta che raggiungevo un successo nell’utilizzo di un sistema operativo diverso da windows, ne tenevo nota nel mio blog, e riportavo passo passo tutto ciò che avevo dovuto digitare da terminale per, che ne so, installare i driver della VGA ATI sul mio computer. questo perché mi capitava spesso di dover formattare il disco fisso e reinstallare il sistema operativo da zero. così facendo, potevo semplicemente accedere a internet e leggere all’interno del mio blog le varie guide che mi servivano per configurare la mia macchina.</p>
+
+<p>e la cosa interessante era che c’era pure gente che mi seguiva e commentava i miei post.
+non tantissimi, in vero, ma comunque più di quanto non abbia mai interagito poi con l’arrivo dei social network. ma quello è un altro discorso..</p>
+
+<p>in ogni caso, oggi ho scoperto questa cosa, e in un rigurgito di tempi ormai passati, mi è venuta voglia di scrivere qui anche cosa si può fare, e cosa invece no, contro questo tipo di falla. la tecnica è stata scoperta a ottobre 2023 e resa pubblica a dicembre dello stesso anno. google ha dichiarato di aver messo in sicurezza gli account compromessi, e ad aprile di quest’anno ha annunciato una protezione che lega la sessione al dispositivo, ma è ancora in fase sperimentale, quindi il problema di fondo resta.</p>
+
+<h2 id="cosa-non-fa-tailscale">cosa non fa tailscale</h2>
+
+<p>prima di scoprire questa cosa stasera, stamattina mi sono cimentato nell’installazione e configurazione di una VPN privata.
+il software si chiama <a href="https://tailscale.com/" target="_blank">tailscale</a>, e su internet si trovano diverse guide e video per la configurazione sui vari sistemi operativi.</p>
+
+<p>in buona sostanza, un dispositivo connesso alla rete domestica può funzionare da exit node: gli altri dispositivi [PC, tablet, smartphone, iphone, Mac] che installano tailscale possono scegliere di instradare verso di lui il proprio traffico internet, e sarà l’exit node a uscire verso la rete del provider. non è automatico: ogni dispositivo deve selezionarlo.</p>
+
+<p>all’inizio avevo pensato che questo potesse proteggermi anche dal furto dei cookie, ma ragionandoci è evidente che non è così. il malware non intercetta i cookie in rete: li legge direttamente dal browser, sul PC infetto, e li spedisce al proprio server. quella che fa da exit node non è una barriera, e i cookie rubati restano perfettamente validi, perché sono quelli della sessione reale.</p>
+
+<p>tailscale resta comunque utile per altro: cifrare il traffico quando mi collego da reti di cui non mi fido e raggiungere da fuori i dispositivi di casa. ma contro questo specifico attacco non serve.</p>
+
+<h2 id="cosa-serve-davvero">cosa serve davvero</h2>
+
+<ul>
+  <li>tenere pulito il PC, perché è lì che il cookie viene rubato</li>
+  <li>se sospetto un’infezione, andare nella pagina dei dispositivi dell’account google e disconnettere o revocare le sessioni: secondo google, una sessione revocata non può essere ripristinata con i cookie rubati</li>
+  <li>cambiare la password, ma sapendo che da sola non basta se il cookie è già stato rigenerato</li>
+</ul>
+
+<p>a tal proposito, dal momento che io utilizzo un vecchio smartphone android come gateway ed exit node, una volta effettuato il login sul play store per scaricare l’app di tailscale, ho provveduto infine a rimuovere l’account google configurato sul telefono android. non protegge gli altri dispositivi, ma su un telefono sempre acceso e collegato alla rete riduce quanto c’è da rubare se dovesse infettarsi.
+ché la prudenza non è mai troppa.</p>
+
+  </div>
+
+  <hr class="post-divider">
+
+  <p class="post-back">
+    <a href="/">
+      ← cd ~
+    </a>
+  </p>
+</article>
+
+<script>
+  (function () {
+    const links = document.querySelectorAll('a.image-popup');
+
+    if (!links.length) return;
+
+    const popup = document.createElement('div');
+    popup.className = 'image-popup-overlay';
+    popup.setAttribute('role', 'dialog');
+    popup.setAttribute('aria-modal', 'true');
+    popup.setAttribute('aria-label', 'Immagine / Image');
+
+    popup.innerHTML = `
+      <button type="button" class="image-popup-close" aria-label="Chiudi / Close">&times;</button>
+      <img class="image-popup-image" alt="">
+    `;
+
+    document.body.appendChild(popup);
+
+    const image = popup.querySelector('.image-popup-image');
+    const closeButton = popup.querySelector('.image-popup-close');
+
+    function openPopup(event) {
+      const link = event.target.closest('a.image-popup');
+
+      if (!link) return;
+
+      event.preventDefault();
+
+      image.src = link.getAttribute('href');
+      image.alt = link.textContent || 'Immagine / Image';
+
+      popup.classList.add('open');
+      document.body.classList.add('image-popup-open');
+    }
+
+    function closePopup() {
+      popup.classList.remove('open');
+      document.body.classList.remove('image-popup-open');
+      image.src = '';
+    }
+
+    links.forEach(link => {
+      link.addEventListener('click', openPopup);
+    });
+
+    closeButton.addEventListener('click', closePopup);
+
+    popup.addEventListener('click', event => {
+      if (event.target === popup) {
+        closePopup();
+      }
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && popup.classList.contains('open')) {
+        closePopup();
+      }
+    });
+  })();
+</script>
+        </div>
+      </section>
+      
+    </main>
+
+    <footer class="site-footer">
+      <p><a href="#" class="audio-link" data-audio="/assets/van.ogg">./HeathenBit</a> &copy; 2026</p>
+    </footer>
+
+  </div>
+
+  <div class="audio-popup" id="audio-popup" role="dialog" aria-modal="false" aria-label="van" aria-hidden="true">
+    <canvas class="audio-equalizer" id="audio-equalizer" width="180" height="36"></canvas>
+    <p class="audio-credits" id="audio-credits"></p>
+  </div>
+
+  <script>
+    const languageButtons = document.querySelectorAll('.lang-button');
+    const storageKey = 'HeathenBit-language';
+    const defaultLanguage = 'en';
+    const isPost = document.body.dataset.isPost === 'true';
+    const pageLang = document.body.dataset.pageLang || defaultLanguage;
+
+    
+
+
+const translations = [
+  
+  {
+    lang: "it",
+    url: "/articles/2024/10/02/tailscale_it/"
+  },
+  
+  {
+    lang: "en",
+    url: "/articles/2024/10/02/tailscale_en/"
+  }
+  
+];
+
+
+    function setLanguage(language, savePreference = true) {
+      if (language !== 'it' && language !== 'en') {
+        language = defaultLanguage;
+      }
+
+      document.documentElement.lang = language;
+
+      document.querySelectorAll('[data-nav-lang]').forEach(link => {
+        link.classList.toggle('hidden', link.dataset.navLang !== language);
+      });
+
+      document.querySelectorAll('[data-lang-text]').forEach(element => {
+        element.classList.toggle('hidden', element.dataset.langText !== language);
+      });
+
+      document.querySelectorAll('[data-post-lang]').forEach(post => {
+        post.classList.toggle('hidden', post.dataset.postLang !== language);
+      });
+
+      languageButtons.forEach(button => {
+        const isActive = button.dataset.lang === language;
+        button.classList.toggle('active', isActive);
+        button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+
+      if (savePreference) {
+        try {
+          localStorage.setItem(storageKey, language);
+        } catch (error) {}
+      }
+    }
+
+    languageButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const targetLang = button.dataset.lang;
+
+        if (isPost && targetLang !== pageLang) {
+          const target = translations.find(item => item.lang === targetLang);
+
+          if (target) {
+            try {
+              localStorage.setItem(storageKey, targetLang);
+            } catch (error) {}
+
+            window.location.href = target.url;
+            return;
+          }
+        }
+
+        setLanguage(targetLang);
+      });
+    });
+
+    let savedLanguage = defaultLanguage;
+
+    try {
+      savedLanguage = localStorage.getItem(storageKey) || defaultLanguage;
+    } catch (error) {
+      savedLanguage = defaultLanguage;
+    }
+
+    if (isPost) {
+      const preferredTranslation = translations.find(item => item.lang === savedLanguage);
+
+      if (savedLanguage !== pageLang && preferredTranslation) {
+        window.location.href = preferredTranslation.url;
+      } else {
+        setLanguage(pageLang, false);
+      }
+    } else {
+      setLanguage(savedLanguage, false);
+    }
+  </script>
+
+  <script>
+    (function () {
+      const footer = document.querySelector('.site-footer');
+      if (!footer) return;
+
+      setTimeout(() => {
+        footer.classList.add('visible');
+      }, 400);
+    })();
+  </script>
+
+  <script src="/assets/text-popup.js" defer></script>
+  <script src="/assets/audio-popup.js"></script>
+</body>
+</html>

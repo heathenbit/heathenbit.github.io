@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/assets/theme.js"></script>
+  <title>creare un backup whatsapp su cloud senza un account google — ./HeathenBit</title>
+  <meta name="description" content="Mitigare la raccolta di dati da parte dei GAFAM, trovare alternative valide ai software mainstream, privacy, controllo e cifratura.
+Mitigating data collection by GAFAM, finding viable alternatives to mainstream software, privacy, control and encryption.">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+
+<body data-is-post="true" data-page-lang="it">
+  <div class="top-controls">
+    <div class="language-switch">
+      <div class="language-switch-inner" role="group" aria-label="Selezione lingua">
+        <button type="button" class="lang-button" data-lang="it">IT</button>
+        <button type="button" class="lang-button" data-lang="en">EN</button>
+      </div>
+    </div>
+
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambia tema / Toggle theme" aria-pressed="false">
+      <span class="theme-icon theme-icon-sun" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path>
+          <path d="M12 20v2"></path>
+          <path d="M4.93 4.93l1.41 1.41"></path>
+          <path d="M17.66 17.66l1.41 1.41"></path>
+          <path d="M2 12h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="M6.34 17.66l-1.41 1.41"></path>
+          <path d="M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+      </span>
+      <span class="theme-icon theme-icon-moon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </span>
+    </button>
+  </div>
+
+  <div class="page">
+
+    <div class="topbar topbar-compact">
+      <nav class="main-nav" aria-label="Navigazione principale">
+  
+  <a href="/manifesto_it.html" data-lang-text="it">manifesto</a>
+  
+  <a href="/whoami.html" data-lang-text="it">whoami?</a>
+  <a href="/index.html" data-lang-text="it">cd ~</a>
+
+  
+  <a href="/manifesto_en.html" data-lang-text="en" class="hidden">manifesto</a>
+  
+  <a href="/whoami.html" data-lang-text="en" class="hidden">whoami?</a>
+  <a href="/index.html" data-lang-text="en" class="hidden">cd ~</a>
+</nav>
+    </div>
+
+    <main>
+      
+      <section class="posts-section">
+        <h1 class="post-title">
+          <a href="/articles/2025/09/16/wa-backup_it/">
+            creare un backup whatsapp su cloud senza un account google
+          </a>
+        </h1>
+
+        
+        <div class="post-card-categories">
+          
+            <span class="post-card-category">howto</span>
+          
+            <span class="post-card-category">android</span>
+          
+            <span class="post-card-category">whatsapp</span>
+          
+        </div>
+        
+
+        <div class="post-content">
+          <article class="post">
+  <header class="post-header">
+    <p class="post-meta">
+      2025-09-16
+    </p>
+  </header>
+
+  <div class="post-content">
+    <h2 id="le-profonde-radici-dellarchivio-chat-di-whatsapp">le profonde radici dell’archivio chat di whatsapp</h2>
+
+<p>era il 2010 quando acquistai il mio primo telefono android. costava 199€ e lo acquistai grazie al rimborso aziendale del quale il mio primo contratto serio di lavoro mi consentiva di poter beneficiare.</p>
+
+<p>era un <a href="https://www.gsmarena.com/sony_ericsson_xperia_x8-3403.php" target="_blank">sony ericsson X8</a>. un telefono che oggi ha 15 anni, ma a guardarlo adesso sembra ne abbia almeno il doppio, tanto si è sviluppata la tecnologia dal 2010.</p>
+
+<p>grazie alle potenzialità che offriva un sistema operativo così future-proof come android, riuscii a lasciarmi alle spalle gli sms e la frustrazione di poter inviare foto solo tramite costosissimi mms, perché potevo finalmente usare anche io quel prodigio tecnologico chiamato whatsapp. era una piccola rivoluzione: immagini, vocali, video, parole, tutto incluso nel traffico internet che già pagavo al mio provider.</p>
+
+<p>nei primi passaggi da un firmware all’altro sul mio telefono [perché sono sempre stato eccessivamente nerd, e ho sempre trovato troppo strette le limitazioni che rispondono al nome di <em>default</em>] fui costretto a perdere i primi archivi di messaggi e chat whatsapp.
+ma una volta imparata la lezione, sono riuscito più o meno a tenere un archivio abbastanza lineare delle mie chat, almeno a partire dal 2012.</p>
+
+<p>questo archivio è sopravvissuto a una dozzina di cambi di telefono e a un numero di almeno tre cifre di firmware cambiati [per un periodo anche con cadenza settimanale, ai bei tempi degli orange fridays di Xiaomi].
+ad oggi, dopo 13 anni, <a href="/assets/files/wa-backup/wa-size.jpg" class="image-popup">questo archivio</a> consta di circa 18GB.</p>
+
+<h2 id="quando-il-backup-ha-iniziato-a-costare">quando il backup ha iniziato a costare</h2>
+
+<p>qualche anno fa finalmente whatsapp ha implementato una funzione piuttosto pratica: sincronizzare i backup delle chat con un account google, in modo da avere una copia in cloud sullo spazio gdrive che fosse sempre aggiornata. in questo modo, qualsiasi cosa potesse accadere al telefono [furto, autocombustione, frittura della scheda madre, kernel-panic] le chat non sarebbero state salvate solo in locale, ma anche al sicuro sul cloud di big G.
+ottimo, un layer di sicurezza che potesse far sì di non vedere perdute, oltre al telefono, anche le chat archiviate dentro whatsapp.</p>
+
+<p>un paio di anni fa però Google fece una scelta commerciale del tutto proficua [per lei]: comunicò che lo spazio occupato dai backup di whatsapp sarebbe stato conteggiato nel cumulo di spazio disponibile su gdrive.
+gli account google con un piano gratuito godono di uno spazio massimo di 15GB totali [comprese email, foto, file, ecc.].</p>
+
+<p>ça va sans dire che per me avrebbe significato la perdita di quel layer di sicurezza di cui sopra. non avrei più potuto salvare i miei backup su gdrive e sarei stato costretto a tenerlo solo in locale, con tutti i rischi connessi.</p>
+
+<p>decisi quindi di procrastinare, e per qualche mese rinnovavo ogni 30 giorni il mio abbonamento google one, che costava 2€/mo e mi dava 100GB di spazio su gdrive. più che sufficienti per farci stare dentro tutto: email, foto, tutto il resto e anche il backup delle chat whatsapp.
+poi un anno fa decisi di procrastinare ancora di più, e sottoscrissi un abbonamento annuale di 20€/y a google one.</p>
+
+<p>il prossimo fine settimana però questo abbonamento sarebbe scaduto, e avrei dovuto rinnovarlo. per un altro anno, o almeno per un altro mese.</p>
+
+<h2 id="lemancipazione-da-google">l’emancipazione da google</h2>
+
+<p>ma già da qualche tempo avevo preso le giuste precauzioni. grazie a <a href="https://metactrl.com/#our-apps" target="_blank">una meravigliosa app</a> [must-have del quale non posso più fare a meno, forse l’app più importante che abbia mai installato sui miei dispositivi mobili], ho già sincronizzato il mio backup locale di whatsapp con un servizio di cloud hosting a mia scelta.</p>
+
+<p>e quindi stamattina ho fatto un ulteriore passo in avanti rispetto alla mia emancipazione da google e dalla morsa del pagamento delle subscription: ho disattivato la mia subscription a google one.
+in questo modo posso conservare al sicuro i miei ultimi 13 anni di messaggi whatsapp ed evitare di pagare a google un abbonamento che, obiettivamente, mi seccava tremendamente dover continuare a sobbarcarmi.</p>
+
+<p>senza contare che sto piano piano cercando di emanciparmi dai servizi google.
+mi rendo ben conto che si tratta di una missione quasi impossibile, dal momento che la stragrande maggioranza dei servizi che uso quotidianamente per praticamente ogni cosa è fornito da big G o da un’azienda made in USA come meta o microsoft, ma se non altro voglio provare a smussare questa dipendenza per quanto possibile.</p>
+
+<p>ho sempre bollato come eccessivamente paranoici quelli che si facevano portavoce dei diritti sulla privacy online e sull’uso consapevole degli strumenti tecnologici. per poter usufruire gratuitamente di servizi di qualità, è implicito che il prezzo da pagare sia la compravendita di dati e la profilazione. ma credo che siamo arrivati a un punto della storia in cui questo tipo di argomenti vada analizzato secondo una prospettiva nuova ed aggiornata, e <a href="https://fightchatcontrol.eu/" target="_blank">ciò che ci aspetta</a> in un futuro spero il meno prossimo possibile, non è comunque rassicurante per niente.</p>
+
+<h2 id="sincronizzare-il-backup-su-un-cloud-a-scelta">sincronizzare il backup su un cloud a scelta</h2>
+
+<p>ma vediamo nel dettaglio come sincronizzare il backup di whatsapp con un servizio di cloud hosting a nostra scelta.</p>
+
+<p>l’app autosync di metaCTRL, a differenza di altre app come swift backup, consente di accedere alla directory /Android presente nell’archiviazione utente /sdcard, e questo è un passaggio fondamentale.
+i backup di whatsapp [compresi anche tutto il resto dei file come immagini, documenti, note vocali, sticker, ecc..] vengono salvati lì dentro, ed è necessario potervi accedere per trasferire il tutto su cloud.</p>
+
+<p>questo è l’elenco dei servizi cloud supportati nativamente da autosync:</p>
+
+<ul>
+  <li>Google Drive</li>
+  <li>OneDrive</li>
+  <li>Dropbox</li>
+  <li>Box</li>
+  <li>MEGA</li>
+  <li>pCloud</li>
+  <li>Yandex.Disk</li>
+  <li>Nextcloud</li>
+  <li>ownCloud</li>
+  <li>WebDAV</li>
+  <li>LAN/SMB</li>
+  <li>SFTP</li>
+  <li>FTP</li>
+</ul>
+
+<p>soprattutto gli ultimi protocolli consentono di impostare la sincronizzazione in maniera svincolata dai grandi player che invece sono all’inizio dell’elenco.</p>
+
+<p>una volta impostate le credenziali d’accesso al servizio scelto, dobbiamo riprodurre sul cloud la stessa gerarchia di directory/file presenti sul telefono. quindi creiamo sul cloud una directory chiamata <code class="language-plaintext highlighter-rouge">whatsapp_backup</code> e impostiamola in maniera tale che contenga al suo interno tutto ciò che è salvato dentro <code class="language-plaintext highlighter-rouge">/sdcard/Android/media/com.whatsapp</code>
+in questo modo avremo sul cloud il percorso <code class="language-plaintext highlighter-rouge">/whatsapp_backup/WhatsApp</code> che contiene i nostri file.</p>
+
+<p>ricordiamoci di impostare la sincronizzazione tramite autosync in maniera che sia <em>upload mirror</em> [così che vengano sincronizzate anche le cancellazioni] e soprattutto non mettiamo la spunta sull’esclusione dei file nascosti o delle sottocartelle.</p>
+
+<h2 id="ripristinare-il-backup-su-un-nuovo-telefono">ripristinare il backup su un nuovo telefono</h2>
+
+<p>quando dovremo ripristinare il backup di whatsapp su un nuovo telefono o su una installazione pulita del SO, dovremo procedere in questo modo:
+innanzitutto dobbiamo ricreare a mano sul telefono la stessa struttura sotto la cartella <code class="language-plaintext highlighter-rouge">/Android</code>, facendo bene attenzione ad avere questo percorso: <code class="language-plaintext highlighter-rouge">/Android/media/com.whatsapp/WhatsApp</code>. al suo interno poi ci saranno le varie cartelle <code class="language-plaintext highlighter-rouge">Backups</code>, <code class="language-plaintext highlighter-rouge">Databases</code>, <code class="language-plaintext highlighter-rouge">Media</code>, ecc..</p>
+
+<p>per riportare a quel percorso i file che abbiamo salvato sul cloud, possiamo riconfigurare autosync in modo che lo faccia in automatico, ma <strong><em>prima</em></strong> dobbiamo creare a mano la struttura delle directory sul telefono. solo dopo impostare autosync per il download [e non più <em>upload mirror</em>] dal cloud al telefono.
+potremmo anche riportare i file tramite MTP, collegando il telefono a un computer che abbia già in locale i file sincronizzati in precedenza, ma il protocollo MTP è estremamente lento e farraginoso, soprattutto con una mole importante di file da gestire.</p>
+
+<p>fino a questo momento però, per il ripristino del backup, non abbiamo ancora mai reinstallato whatsapp sul telefono.
+e questo è un passaggio fondamentale: l’installazione di whatsapp sul telefono va effettuata solo dopo che la struttura sotto <code class="language-plaintext highlighter-rouge">/Android/media/</code> è stata creata e riempita di tutti i file e cartelle, altrimenti il ripristino non viene proposto in fase di avvio.</p>
+
+<p>una volta terminata la copia / download di tutti i file, possiamo installare whatsapp e fare il primo avvio. inseriamo il numero di telefono collegato al backup fatto in precedenza e subito dopo ci verrà <a href="/assets/files/wa-backup/wa-restore.png" class="image-popup">proposto il ripristino</a>.</p>
+
+<p>attenzione però: se sul telefono è configurato un account google con un backup su gdrive, whatsapp potrebbe proporci quello al posto del backup locale. per forzare il ripristino dal backup locale, prima di avviare whatsapp possiamo rimuovere temporaneamente l’account google dal telefono [impostazioni &gt; account], e riaggiungerlo a ripristino completato.</p>
+
+<p>è importante ripristinare in questa fase. se cliccassimo su “skip”, il backup non verrebbe ripristinato e al backup successivo quello esistente verrebbe sostituito da uno che contiene solo le chat ricevute da quel momento in poi.</p>
+
+  </div>
+
+  <hr class="post-divider">
+
+  <p class="post-back">
+    <a href="/">
+      ← cd ~
+    </a>
+  </p>
+</article>
+
+<script>
+  (function () {
+    const links = document.querySelectorAll('a.image-popup');
+
+    if (!links.length) return;
+
+    const popup = document.createElement('div');
+    popup.className = 'image-popup-overlay';
+    popup.setAttribute('role', 'dialog');
+    popup.setAttribute('aria-modal', 'true');
+    popup.setAttribute('aria-label', 'Immagine / Image');
+
+    popup.innerHTML = `
+      <button type="button" class="image-popup-close" aria-label="Chiudi / Close">&times;</button>
+      <img class="image-popup-image" alt="">
+    `;
+
+    document.body.appendChild(popup);
+
+    const image = popup.querySelector('.image-popup-image');
+    const closeButton = popup.querySelector('.image-popup-close');
+
+    function openPopup(event) {
+      const link = event.target.closest('a.image-popup');
+
+      if (!link) return;
+
+      event.preventDefault();
+
+      image.src = link.getAttribute('href');
+      image.alt = link.textContent || 'Immagine / Image';
+
+      popup.classList.add('open');
+      document.body.classList.add('image-popup-open');
+    }
+
+    function closePopup() {
+      popup.classList.remove('open');
+      document.body.classList.remove('image-popup-open');
+      image.src = '';
+    }
+
+    links.forEach(link => {
+      link.addEventListener('click', openPopup);
+    });
+
+    closeButton.addEventListener('click', closePopup);
+
+    popup.addEventListener('click', event => {
+      if (event.target === popup) {
+        closePopup();
+      }
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && popup.classList.contains('open')) {
+        closePopup();
+      }
+    });
+  })();
+</script>
+        </div>
+      </section>
+      
+    </main>
+
+    <footer class="site-footer">
+      <p><a href="#" class="audio-link" data-audio="/assets/van.ogg">./HeathenBit</a> &copy; 2026</p>
+    </footer>
+
+  </div>
+
+  <div class="audio-popup" id="audio-popup" role="dialog" aria-modal="false" aria-label="van" aria-hidden="true">
+    <canvas class="audio-equalizer" id="audio-equalizer" width="180" height="36"></canvas>
+    <p class="audio-credits" id="audio-credits"></p>
+  </div>
+
+  <script>
+    const languageButtons = document.querySelectorAll('.lang-button');
+    const storageKey = 'HeathenBit-language';
+    const defaultLanguage = 'en';
+    const isPost = document.body.dataset.isPost === 'true';
+    const pageLang = document.body.dataset.pageLang || defaultLanguage;
+
+    
+
+
+const translations = [
+  
+  {
+    lang: "it",
+    url: "/articles/2025/09/16/wa-backup_it/"
+  },
+  
+  {
+    lang: "en",
+    url: "/articles/2025/09/16/wa-backup_en/"
+  }
+  
+];
+
+
+    function setLanguage(language, savePreference = true) {
+      if (language !== 'it' && language !== 'en') {
+        language = defaultLanguage;
+      }
+
+      document.documentElement.lang = language;
+
+      document.querySelectorAll('[data-nav-lang]').forEach(link => {
+        link.classList.toggle('hidden', link.dataset.navLang !== language);
+      });
+
+      document.querySelectorAll('[data-lang-text]').forEach(element => {
+        element.classList.toggle('hidden', element.dataset.langText !== language);
+      });
+
+      document.querySelectorAll('[data-post-lang]').forEach(post => {
+        post.classList.toggle('hidden', post.dataset.postLang !== language);
+      });
+
+      languageButtons.forEach(button => {
+        const isActive = button.dataset.lang === language;
+        button.classList.toggle('active', isActive);
+        button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+
+      if (savePreference) {
+        try {
+          localStorage.setItem(storageKey, language);
+        } catch (error) {}
+      }
+    }
+
+    languageButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const targetLang = button.dataset.lang;
+
+        if (isPost && targetLang !== pageLang) {
+          const target = translations.find(item => item.lang === targetLang);
+
+          if (target) {
+            try {
+              localStorage.setItem(storageKey, targetLang);
+            } catch (error) {}
+
+            window.location.href = target.url;
+            return;
+          }
+        }
+
+        setLanguage(targetLang);
+      });
+    });
+
+    let savedLanguage = defaultLanguage;
+
+    try {
+      savedLanguage = localStorage.getItem(storageKey) || defaultLanguage;
+    } catch (error) {
+      savedLanguage = defaultLanguage;
+    }
+
+    if (isPost) {
+      const preferredTranslation = translations.find(item => item.lang === savedLanguage);
+
+      if (savedLanguage !== pageLang && preferredTranslation) {
+        window.location.href = preferredTranslation.url;
+      } else {
+        setLanguage(pageLang, false);
+      }
+    } else {
+      setLanguage(savedLanguage, false);
+    }
+  </script>
+
+  <script>
+    (function () {
+      const footer = document.querySelector('.site-footer');
+      if (!footer) return;
+
+      setTimeout(() => {
+        footer.classList.add('visible');
+      }, 400);
+    })();
+  </script>
+
+  <script src="/assets/text-popup.js" defer></script>
+  <script src="/assets/audio-popup.js"></script>
+</body>
+</html>
