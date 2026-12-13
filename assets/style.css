@@ -718,6 +718,41 @@ html[data-theme="light"] .post-card-category:focus-visible {
   box-shadow: 0 0 6px var(--glow-soft);
 }
 
+/* Tag "monday digest": cyan */
+.post-card-category.post-card-category-digest {
+  border-color: var(--cyan-dim);
+  color: var(--cyan);
+  text-shadow:
+    0 0 4px rgba(34, 211, 238, 0.10),
+    0 0 10px rgba(34, 211, 238, 0.10);
+  box-shadow:
+    0 0 6px rgba(34, 211, 238, 0.10),
+    0 0 14px rgba(34, 211, 238, 0.10);
+}
+
+.post-card-category.post-card-category-digest:hover,
+.post-card-category.post-card-category-digest:focus-visible {
+  color: var(--cyan-soft);
+  border-color: var(--cyan);
+  text-shadow:
+    0 0 6px rgba(34, 211, 238, 0.28),
+    0 0 16px rgba(34, 211, 238, 0.10);
+  box-shadow:
+    0 0 8px rgba(34, 211, 238, 0.28),
+    0 0 20px rgba(34, 211, 238, 0.10);
+}
+
+html[data-theme="light"] .post-card-category.post-card-category-digest {
+  text-shadow: none;
+  box-shadow: none;
+}
+
+html[data-theme="light"] .post-card-category.post-card-category-digest:hover,
+html[data-theme="light"] .post-card-category.post-card-category-digest:focus-visible {
+  text-shadow: none;
+  box-shadow: 0 0 6px rgba(8, 145, 178, 0.25);
+}
+
 .posts-section {
   max-width: 100%;
   min-width: 0;
