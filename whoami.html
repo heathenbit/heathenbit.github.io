@@ -10,7 +10,11 @@ permalink: /whoami.html
   <script src="{{ '/assets/theme.js' | relative_url }}"></script>
   <title>./whoami?</title>
   <meta name="description" content="who am I?">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="icon" id="favicon" type="image/x-icon"
+      href="{{ '/assets/favicon-dark.ico' | relative_url }}"
+      data-dark="{{ '/assets/favicon-dark.ico' | relative_url }}"
+      data-light="{{ '/assets/favicon-light.ico' | relative_url }}">
+	  <script src="{{ '/assets/favicon.js' | relative_url }}"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
