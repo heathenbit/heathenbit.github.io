@@ -810,6 +810,7 @@ html[data-theme="light"] .post-card-category.post-card-category-digest:focus-vis
   color: var(--text-soft);
 }
 
+.post-content h1,
 .post-content h2,
 .post-content h3 {
   margin: 2rem 0 0.75rem;
