@@ -10,9 +10,10 @@ categories: [monthly digest]
 ## Muse, l'agente AI di meta
 
 meta ha spinto **Muse**, il suo agente AI, verso i più di 3 miliardi di utenti complessivi tra facebook, instagram e whatsapp, e dal lancio di settembre i download sono già oltre 10 milioni.\\
-a differenza di altre soluzioni come claude, chatGPT o deepseek, nelle quali l'utente sceglie di iscriversi al servizio per usarlo [quindi c'è a monte una proattività decisionale esplicita], Muse viene direttamente "pushato" all'interno dell'app di messaggistica più utilizzata al mondo, e tutte queste persone si ritrovano con un'icona in più direttamente nell'interfaccia principale dell'applicazione, subito sopra a quella di Meta AI che a sua volta era già stata integrata nel 2025.\\
+a differenza di altre soluzioni come claude, chatGPT o deepseek, nelle quali l'utente sceglie di iscriversi al servizio per usarlo [quindi c'è a monte una proattività decisionale esplicita], Muse viene direttamente "pushato" all'interno dell'app di messaggistica più utilizzata al mondo, e tutte queste persone si ritrovano con un'icona in più direttamente nell'interfaccia principale dell'applicazione, subito sotto a quella di Meta AI che a sua volta era già stata integrata nel 2025.\\
 entrambi i pulsanti non si possono nemmeno nascondere: al momento non esiste un'impostazione per farlo, né su android né su iphone, e chi non vuole usarli se li ritrova comunque nella scheda chat.\\
-per quanto riguarda Meta AI, una volta utilizzato, crea nell'elenco principale una chat separata dalle altre e basta rimuovere quella chat, per Muse il discorso è differente: una volta premuto il pulsante bisogna registrarsi per utilizzarlo. e chi ha già attivato l'agente Muse può solo scollegarlo dalle info del contatto.\\
+per quanto riguarda Meta AI [quella con l'icona a forma di fiore violetto], una volta utilizzato, crea nell'elenco principale una chat separata dalle altre e basta rimuovere quella chat per disfarsene.\\
+per Muse il discorso è differente: una volta premuto il pulsante bisogna registrarsi per utilizzarlo. e chi ha già attivato l'agente Muse può solo scollegarlo dalle info del contatto.\\
 Muse è un agente che non si limita a rispondere come fa invece Meta AI: Muse legge, scrive e agisce al posto tuo, e per farlo richiede accessi estremamente ampi.\\
 nelle ultime settimane tre episodi hanno sollevato preoccupazione e perplessità.
 
