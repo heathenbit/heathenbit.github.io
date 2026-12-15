@@ -39,7 +39,7 @@
         font-size="72" font-weight="700" fill="#33ff66"
         filter="url(#glow)">./HeathenBit</text>
 
-  <rect x="66" y="168" width="510" height="3" fill="url(#accent)"/>
+  <rect x="66" y="168" width="515" height="3" fill="url(#accent)"/>
 
   <text x="66" y="212"
         font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif"
