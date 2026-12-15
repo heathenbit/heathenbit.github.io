@@ -24,22 +24,22 @@ Open tools, respectful interfaces, control in the hands of the user.
 
 ## ./goals
 
-- Reduce dependence on data-harvesting platforms
-- Explore practical alternatives to mainstream software
-- Promote privacy, user control and encryption
-- Document tools, workflows and security practices in a clear, accessible way
+- reduce dependence on data-harvesting platforms
+- explore practical alternatives to mainstream software
+- promote privacy, user control and encryption
+- document tools, workflows and security practices in a clear, accessible way
 
 ## ./features
 
-- **Bilingual interface** — Italian and English, with English as the default language and the choice saved in the browser
-- **Light and dark themes** — system-aware by default, with the manual preference saved in `localStorage`
-- **Translated articles** — every post and page has an `it` and `en` version linked by the same `ref`; switching language jumps to its translation
-- **Manifesto** — a standalone page, available in both languages, that explains why the site exists
-- **Terminal-inspired design** — JetBrains Mono, scanlines, green glow, typewriter title and terminal-style code blocks
-- **Interactive popups** — typed text bubbles attached to links [full width on mobile, opening from the tap point], an audio popup with a live equalizer and typed credits, and an image lightbox for posts
-- **Readable code** — inline code and extended code blocks use JetBrains Mono; extended blocks use a dark terminal-style surface with horizontal scrolling
-- **Custom scrollbars** — scrollbar colors follow the active light or dark theme
-- **No trackers** — only HTML, CSS and vanilla JavaScript, with no client-side dependencies
+- **bilingual interface** — Italian and English, with English as the default language and the choice saved in the browser
+- **light and dark themes** — system-aware by default, with the manual preference saved in `localStorage`
+- **translated articles** — every post and page has an `it` and `en` version linked by the same `ref`; switching language jumps to its translation
+- **manifesto** — a standalone page, available in both languages, that explains why the site exists
+- **terminal-inspired design** — JetBrains Mono, scanlines, green glow, typewriter title and terminal-style code blocks
+- **interactive popups** — typed text bubbles attached to links [full width on mobile, opening from the tap point], an audio popup with a live equalizer and typed credits, and an image lightbox for posts
+- **readable code** — inline code and extended code blocks use JetBrains Mono; extended blocks use a dark terminal-style surface with horizontal scrolling
+- **custom scrollbars** — scrollbar colors follow the active light or dark theme
+- **no trackers** — only HTML, CSS and vanilla JavaScript, with no client-side dependencies
 
 ## ./structure
 
@@ -75,7 +75,7 @@ heathenbit.github.io/
 
 ## ./publishing
 
-The site is published through GitHub Pages. Commit the changes with GitHub Desktop and push to `main`; GitHub Pages builds the Jekyll site automatically.
+the site is published through GitHub Pages. commit the changes with GitHub Desktop and push to `main`; GitHub Pages builds the Jekyll site automatically.
 
 ---
 
