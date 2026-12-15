@@ -718,7 +718,7 @@ html[data-theme="light"] .post-card-category:focus-visible {
   box-shadow: 0 0 6px var(--glow-soft);
 }
 
-/* Tag "monthly digest": cyan */
+/* Tag "monday digest": cyan */
 .post-card-category.post-card-category-digest {
   border-color: var(--cyan-dim);
   color: var(--cyan);

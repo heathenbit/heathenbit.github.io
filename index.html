@@ -119,7 +119,7 @@
               <span class="post-card-title">{{ post.title }}</span>
               <span class="post-card-categories">
                 {% for category in post.categories %}
-                  <span class="post-card-category{% if category == 'monthly digest' %} post-card-category-digest{% endif %}">{{ category }}</span>
+                  <span class="post-card-category{% if category == 'monday digest' %} post-card-category-digest{% endif %}">{{ category }}</span>
                 {% endfor %}
               </span>
               <span class="post-card-date">{{ post.date | date: '%Y-%m-%d' }}</span>
@@ -135,7 +135,7 @@
               <span class="post-card-title">{{ post.title }}</span>
               <span class="post-card-categories">
                 {% for category in post.categories %}
-                  <span class="post-card-category{% if category == 'monthly digest' %} post-card-category-digest{% endif %}">{{ category }}</span>
+                  <span class="post-card-category{% if category == 'monday digest' %} post-card-category-digest{% endif %}">{{ category }}</span>
                 {% endfor %}
               </span>
               <span class="post-card-date">{{ post.date | date: '%Y-%m-%d' }}</span>
