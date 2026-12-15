@@ -11,13 +11,16 @@
       <stop offset="1" stop-color="#1d5c33"/>
     </linearGradient>
 
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+  <feGaussianBlur stdDeviation="4" result="blur"/>
+  <feComponentTransfer in="blur" result="softBlur">
+    <feFuncA type="linear" slope="0.6"/>
+  </feComponentTransfer>
+  <feMerge>
+    <feMergeNode in="softBlur"/>
+    <feMergeNode in="SourceGraphic"/>
+  </feMerge>
+</filter>
 
     <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="4" fill="transparent"/>
