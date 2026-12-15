@@ -885,7 +885,7 @@ html[data-theme="light"] .post-card-category.post-card-category-digest:focus-vis
   border: 0;
   border-radius: 0;
   box-shadow: none;
-  font-size: 0.95rem;
+  font-size: 0.90rem;
   line-height: 1.65;
   display: block;
 }
