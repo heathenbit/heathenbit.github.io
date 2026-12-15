@@ -882,7 +882,9 @@ html[data-theme="light"] .post-card-category.post-card-category-digest:focus-vis
   background: transparent;
   color: inherit;
   padding: 0;
+  border: 0;
   border-radius: 0;
+  box-shadow: none;
   font-size: 0.95rem;
   line-height: 1.65;
   display: block;
@@ -973,8 +975,8 @@ pre code {
 }
 
 code {
-  background-color: #1a1a1a;
-  color: #e6e6e6;
+  background-color: var(--terminal-bg);
+  color: var(--terminal-text);
   border-radius: 4px;
   padding: 2px 6px;
   font-size: 0.9em;
