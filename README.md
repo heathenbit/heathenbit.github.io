@@ -36,10 +36,10 @@ Open tools, respectful interfaces, control in the hands of the user.
 - **translated articles** — every post and page has an `it` and `en` version linked by the same `ref`; switching language jumps to its translation
 - **manifesto** — a standalone page, available in both languages, that explains why the site exists
 - **terminal-inspired design** — JetBrains Mono, scanlines, green glow, typewriter title and terminal-style code blocks
-- **interactive popups** — typed text bubbles attached to links [full width on mobile, opening from the tap point], an audio popup with a live equalizer and typed credits, and an image lightbox for posts
+- **interactive popups** — typed text bubbles attached to links
 - **readable code** — inline code and extended code blocks use JetBrains Mono; extended blocks use a dark terminal-style surface with horizontal scrolling
 - **custom scrollbars** — scrollbar colors follow the active light or dark theme
-- **no trackers** — only HTML, CSS and vanilla JavaScript, with no client-side dependencies
+- **no trackers, no ads** — only HTML, CSS and vanilla JavaScript, with no client-side dependencies
 
 ## ./structure
 
@@ -53,12 +53,10 @@ heathenbit.github.io/
 ├── assets/
 │   ├── style.css         # styling, themes, popups, scrollbars and code blocks
 │   ├── theme.js          # light/dark theme toggle
-│   ├── text-popup.js     # shared text popup
-│   ├── audio-popup.js    # shared audio popup with equalizer
 │   ├── files/            # scripts, images and downloadable files for posts
 │   └── readme-banner.svg # banner for this readme
 ├── _config.yml           # site configuration
-├── index.html            # homepage with article grid
+├── index.html            # homepage
 └── whoami.html           # ./whoami? page
 ```
 
