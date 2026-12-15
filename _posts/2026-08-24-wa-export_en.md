@@ -12,7 +12,7 @@ categories: [howto, android, whatsapp]
 on my slow but steady path of disconnecting from big tech and breaking free of it, I've found and fine-tuned a system that fits my specific case for exporting the chats with my whatsapp contacts.
 there are 15 years of my life in there, and they've always been extremely at risk through every firmware and phone change I've ever gone through over the years. still, I managed to preserve everything, or at least a good 90% of it, and now I want to archive the most important chats so that I'm no longer tied to that messaging platform every time I want to dig up old conversations.
 
-**work in progress:** the procedure described in this article is still under development and isn't 100% complete. it works in my specific case, but it might not cover every situation, whatsapp version or phone setup, and some steps might change or be expanded in the future. the article will be updated as the method gets refined.
+<span style="color:#FF0000;"><strong>work in progress</strong></span>: the procedure described in this article is still under development and isn't 100% complete. it works in my specific case, but it might not cover every situation, whatsapp version or phone setup, and some steps might change or be expanded in the future. the article will be updated as the method gets refined.
 
 ## preliminary steps
 

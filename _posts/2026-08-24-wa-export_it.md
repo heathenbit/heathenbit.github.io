@@ -12,7 +12,7 @@ categories: [howto, android, whatsapp]
 nel lento ma progressivo percorso di disconnessione ed emancipazione dalle big tech, ho trovato e messo a punto un sistema adatto al mio specifico caso per esportare le chat con i miei contatti whatsapp.
 lì dentro ci sono 15 anni di vita, e sono sempre stati estremamente a rischio durante tutti i cambi di firmware e telefono che abbia mai effettuato nel corso del tempo. sono però riuscito a preservare tutto, almeno per un buon 90%, e adesso voglio archiviare le chat più importanti in maniera da non dover essere sempre vincolato all'utilizzo di quella piattaforma di messaggistica per andare a ricercare le vecchie conversazioni.
 
-**work in progress:** la procedura descritta in questo articolo è ancora in fase di sviluppo e non è completa al 100%. funziona nel mio caso specifico, ma potrebbe non coprire ogni situazione, versione di whatsapp o configurazione del telefono, e alcuni passaggi potrebbero cambiare o essere integrati in futuro. l'articolo verrà aggiornato man mano che il metodo viene perfezionato.
+<span style="color:#FF0000;"><strong>work in progress</strong></span>: la procedura descritta in questo articolo è ancora in fase di sviluppo e non è completa al 100%. funziona nel mio caso specifico, ma potrebbe non coprire ogni situazione, versione di whatsapp o configurazione del telefono, e alcuni passaggi potrebbero cambiare o essere integrati in futuro. l'articolo verrà aggiornato man mano che il metodo viene perfezionato.
 
 ## procedure preliminari
 
