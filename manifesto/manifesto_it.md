@@ -74,16 +74,36 @@ tutti i punti elencati finora non riguardano solo la privacy intesa come riserva
 - l'indipendenza di istituzioni che devono poter lavorare senza che qualcuno spenga loro l'infrastruttura;
 - la salvaguardia della propria integrità digitale, senza che questa possa venire alterata o cadere in mano di soggetti che possano sfruttare quei dati a nostro svantaggio.
 
-chi controlla l'infrastruttura può, per scelta o per obbligo di legge, sorvegliare, censurare o interrompere un servizio. quando una persona, un'organizzazione o perfino un tribunale dipende da una sola piattaforma, la sua libertà dipende dal permesso di quella piattaforma. è la condizione che nel titolo chiamo "sudditi del terzo millennio".
+chi controlla l'infrastruttura può, per scelta o per obbligo di legge, sorvegliare, censurare o interrompere un servizio. quando una persona, un'organizzazione o perfino un tribunale dipende da una sola piattaforma, la sua libertà dipende dal permesso di quella piattaforma. è la condizione che nel titolo del manifesto chiamo "sudditi del terzo millennio".
 
 ## cosa possiamo fare
 
-emanciparsi del tutto è irrealistico, irrazionale e con vibes da complottismo, ma ridurre la dipendenza è possibile:
+emanciparsi del tutto è irrealistico, irrazionale e con vibes da complottismo, ma ridurre la dipendenza è ancora possibile:
 
 1. **scegliere software aperto** quando esiste un'alternativa valida, perché il codice è verificabile e non legato a un solo fornitore.
-2. **non concentrare tutto in un solo account** [*don't put all your eggs in one basket*, come direbbero oltremanica] distribuire posta, archivio e identità su servizi diversi riduce il danno se uno di questi viene chiuso o bloccato.
-3. **tenere copie locali** di ciò che conta, come mostra il [post sul backup di whatsapp]({{ '/articles/2025/09/16/wa-backup_it/' | relative_url }}){:target="_blank"}.
-4. **informarsi, informare e discutere** con quante più persone possibile degli scenari che si aprirebbero se le regole di accesso a internet venissero davvero ristrette per legge: identità obbligatoria per aprire un account, installazioni consentite solo ad app registrate, interruzioni decise dall'alto. sono temi che oggi sembrano lontani o tecnici, ma le leggi passano più facilmente quando se ne parla poco, e parlarne prima è l'unico momento in cui si può ancora pesare sulle scelte.
+2. **non concentrare tutto in un solo account** [*don't put all your eggs in one basket*, come direbbero oltremanica]: distribuire posta, archivio e identità su servizi diversi riduce il danno se uno di questi viene chiuso o bloccato.
+3. **tenere copie locali** di ciò che conta, perché perdere l'accesso ai nostri ricordi equivale a perdere una parte importante di noi stessi.
+4. **informarsi, informare e discutere** con quante più persone possibile degli scenari che si aprirebbero se le regole di accesso a internet venissero davvero ristrette per legge: identità obbligatoria per aprire un account, installazioni consentite solo ad app registrate, interruzioni decise dall'alto. sono temi che oggi sembrano lontani o tecnici, ma <u>le leggi passano più facilmente quando se ne parla poco</u>, e parlarne prima è l'unico momento in cui si può ancora pesare sulle scelte.
 5. **cifrare** i dati e le comunicazioni, così che chi li ospita non possa leggerli. è una misura accessoria: da sola non risolve la dipendenza, ma protegge ciò che resta nei servizi che continuiamo a usare.
 
-il web è nato per essere di tutti. riprendersi una parte di quel controllo non è una battaglia ideologica, ma un lavoro pratico fatto di scelte quotidiane, e di conversazioni, che prevedono un impegno e un adattamento a sfide sempre nuove.
+<div class="manifesto-terminal">
+  <div class="terminal-window">
+    <div class="terminal-header">
+      <span class="terminal-title">heathen@bit:~</span>
+
+      <span class="terminal-controls" aria-hidden="true">
+        <span class="terminal-control terminal-control-minimize"></span>
+        <span class="terminal-control terminal-control-maximize"></span>
+        <span class="terminal-control terminal-control-close"></span>
+      </span>
+    </div>
+
+    <div class="terminal-body">
+      <p class="terminal-text">il web è nato per essere di tutti. riprendersi una parte di quel controllo non è una battaglia ideologica: è una questione pratica di autonomia.</p>
+<p class="terminal-text">le regole sull'accesso alla rete sono sempre più rigide e le decisioni che contano arrivano dall'alto, spesso senza che nessuno ce le spieghi. capirle e trovare alternative più trasparenti e rispettose dei nostri dati personali è un lavoro lungo e faticoso, che richiede costanza e impegno.</p>
+<p class="terminal-text">ma è arrivato il momento di non lasciare ad altri la scelta su come gestire le nostre presenze digitali, solo per la comodità di un servizio. questo caldo cuscino morbidissimo nasconde insidie che abbiamo sottovalutato a lungo.</p>
+<p class="terminal-text">serve un confronto aperto, collettivo e fatto da persone comuni: discutere, informarsi, condividere scelte e margini di autonomia.</p>
+<p class="terminal-text">questo spazio nasce per questo: è un punto di partenza e una fonte di informazione su temi che non possono più essere liquidati come &quot;roba da smanettoni&quot;.<span class="terminal-cursor" aria-hidden="true">|</span></p>
+    </div>
+  </div>
+</div>

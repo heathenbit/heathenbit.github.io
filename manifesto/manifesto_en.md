@@ -78,12 +78,32 @@ whoever controls the infrastructure can, by choice or by legal obligation, surve
 
 ## what we can do
 
-breaking free completely is unrealistic, irrational and gives off conspiracy-theory vibes, but reducing dependence is possible:
+breaking free completely is unrealistic, irrational and gives off conspiracy-theory vibes, but reducing dependence is still possible:
 
-1. **choose open software** whenever there's a valid alternative, because the code can be verified and isn't tied to a single vendor.
-2. **don't put everything in one account** [or *don't put all your eggs in one basket*] spreading mail, storage and identity across different services limits the damage if one of them gets closed or blocked.
-3. **keep local copies** of what matters, as the post on [whatsapp backups]({{ '/articles/2025/09/16/wa-backup_en/' | relative_url }}){:target="_blank"} shows.
-4. **get informed, inform others and talk about it** with as many people as possible, about the scenarios that would open up if the rules for accessing the internet were really tightened by law: mandatory identity to open an account, installations allowed only for registered apps, shutdowns decided from above. these topics seem distant or technical today, but laws pass more easily when they're hardly talked about, and talking about them beforehand is the only moment when you can still weigh on the choices.
+1. **choose open software** when a valid alternative exists, because the code can be verified and isn't tied to a single vendor.
+2. **don't put everything in one account** [*don't put all your eggs in one basket*, as they say]: spreading mail, storage and identity across different services limits the damage if one of them gets closed or blocked.
+3. **keep local copies** of what matters, because losing access to our memories is like losing an important part of ourselves.
+4. **get informed, inform others and talk about it** with as many people as possible, about the scenarios that would open up if the rules for accessing the internet were really tightened by law: mandatory identity to open an account, installations allowed only for registered apps, shutdowns decided from above. these topics seem distant or technical today, but <u>laws pass more easily when they're hardly talked about</u>, and talking about them beforehand is the only moment when you can still weigh on the choices.
 5. **encrypt** your data and communications, so that whoever hosts them can't read them. it's a secondary measure: on its own it doesn't solve dependence, but it protects what remains on the services we keep using.
 
-the web was born to belong to everyone. taking back a part of that control isn't an ideological battle, but practical work made of everyday choices, and of conversations, that require effort and adapting to ever-new challenges.
+<div class="manifesto-terminal">
+  <div class="terminal-window">
+    <div class="terminal-header">
+      <span class="terminal-title">heathen@bit:~</span>
+
+      <span class="terminal-controls" aria-hidden="true">
+        <span class="terminal-control terminal-control-minimize"></span>
+        <span class="terminal-control terminal-control-maximize"></span>
+        <span class="terminal-control terminal-control-close"></span>
+      </span>
+    </div>
+
+    <div class="terminal-body">
+<p class="terminal-text">the web was born to belong to everyone. taking back a part of that control is not an ideological battle: it's a practical question of autonomy.</p>
+<p class="terminal-text">the rules on access to the network are getting ever stricter, and the decisions that matter come from above, often without anyone explaining them to us. understanding them and finding alternatives that are more transparent and more respectful of our personal data is long, hard work, requiring consistency and commitment.</p>
+<p class="terminal-text">but the time has come to stop leaving it to others to decide how we manage our digital presences, just for the convenience of a service. this warm, super-soft cushion hides pitfalls that we have underestimated for a long time.</p>
+<p class="terminal-text">we need an open, collective conversation, led by ordinary people: discussing, getting informed, sharing choices and room for autonomy.</p>
+<p class="terminal-text">this space exists for this reason: it is a starting point and a source of information on topics that can no longer be dismissed as &quot;geek stuff&quot;.<span class="terminal-cursor" aria-hidden="true">|</span></p>
+    </div>
+  </div>
+</div>
