@@ -627,6 +627,33 @@ html[data-theme="light"] .theme-icon-moon {
 }
 
 /* --------------------------------------------
+   5.2 Manifesto terminal
+   -------------------------------------------- */
+
+.manifesto-terminal {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 3rem 0 0;
+}
+
+.post-content .manifesto-terminal .terminal-text,
+html[data-theme="light"] .post-content .manifesto-terminal .terminal-text {
+  color: var(--terminal-soft-green);
+  text-align: left;
+}
+
+.post-content .manifesto-terminal .terminal-text,
+html[data-theme="light"] .post-content .manifesto-terminal .terminal-text {
+  margin: 0;
+}
+
+.post-content .manifesto-terminal .terminal-text + .terminal-text,
+html[data-theme="light"] .post-content .manifesto-terminal .terminal-text + .terminal-text {
+  margin-top: 1rem;
+}
+
+/* --------------------------------------------
    6. Posts
    -------------------------------------------- */
 
