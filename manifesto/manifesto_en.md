@@ -100,7 +100,7 @@ breaking free completely is unrealistic, irrational and gives off conspiracy-the
 
     <div class="terminal-body">
 <p class="terminal-text">MANIFESTO</p>
-<p class="terminal-text">the web was born to belong to everyone. taking back a part of that control is not an ideological battle: it's a practical question of autonomy.</p>
+<p class="terminal-text">the web was born to belong to everyone. taking back a part of that control is not a mere ideological battle: it's a practical question of autonomy.</p>
 <p class="terminal-text">the rules on access to the network are getting ever stricter, and the decisions that matter come from above, often without anyone explaining them to us. understanding them and finding alternatives that are more transparent and more respectful of our personal data is long, hard work, requiring consistency and commitment.</p>
 <p class="terminal-text">but the time has come to stop leaving it to others to decide how we manage our digital presences, just for the convenience of a service. this warm, super-soft cushion hides pitfalls that we have underestimated for a long time.</p>
 <p class="terminal-text">we need an open, collective conversation, led by ordinary people: discussing, getting informed, sharing choices and room for autonomy.</p>
