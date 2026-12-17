@@ -101,8 +101,8 @@ emanciparsi del tutto è irrealistico, irrazionale e con vibes da complottismo, 
 <p class="terminal-text">MANIFESTO</p>
 <p class="terminal-text">il web è nato per essere di tutti. riprendersi una parte di quel controllo non è una mera battaglia ideologica: è una questione pratica di autonomia.</p>
 <p class="terminal-text">le regole sull'accesso alla rete sono sempre più rigide e le decisioni che contano arrivano dall'alto, spesso senza che nessuno ce le spieghi. capirle e trovare alternative più trasparenti e rispettose dei nostri dati personali è un lavoro lungo e faticoso, che richiede costanza e impegno.</p>
-<p class="terminal-text">ma è arrivato il momento di non lasciare ad altri la scelta su come gestire le nostre presenze digitali, solo per la comodità di un servizio. questo caldo cuscino morbidissimo nasconde insidie che abbiamo sottovalutato a lungo.</p>
-<p class="terminal-text">serve un confronto aperto, collettivo e fatto da persone comuni: discutere, informarsi, condividere scelte e margini di autonomia.</p>
+<p class="terminal-text">ma è arrivato il momento di non lasciare ad altri la scelta su come gestire le nostre presenze digitali, solo per la comodità di un servizio: questo caldo cuscino morbidissimo nasconde insidie che abbiamo sottovalutato troppo a lungo.</p>
+<p class="terminal-text">serve un confronto collettivo aperto, fatto da persone comuni: discutere, informarsi, condividere scelte e margini di autonomia calibrati per ogni singolo utente</p>
 <p class="terminal-text">questo spazio nasce per questo: è un punto di partenza e una fonte di informazione su temi che non possono più essere liquidati come &quot;roba da smanettoni&quot;.</p>
 <p class="terminal-text"><br><br>/* ---------- end of file ---------- */</p>
     </div>
