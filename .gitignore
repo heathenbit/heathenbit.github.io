@@ -13,3 +13,6 @@ vendor/
 
 # Script locale
 serve.bat
+
+# Post scartati, solo in locale
+_discarded_posts/
