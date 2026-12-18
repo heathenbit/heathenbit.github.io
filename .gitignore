@@ -1,6 +1,6 @@
 **/desktop.ini
 
-# Jekyll locale
+# local Jekyll
 _site/
 .jekyll-cache/
 .jekyll-metadata
@@ -11,5 +11,8 @@ Gemfile.lock
 .bundle/
 vendor/
 
-# Script locale
+# local script
 serve.bat
+
+# discarded posts, local only
+_discarded-posts/
