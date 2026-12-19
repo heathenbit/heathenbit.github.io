@@ -36,9 +36,9 @@
   }
 
   document.addEventListener('click', function (e) {
-    var link = e.target.closest('.image-popup-link');
+    var link = e.target.closest('.image-popup-link, .image-popup');
     if (!link) return;
     e.preventDefault();
-    open(link.getAttribute('data-popup-image'));
+    open(link.getAttribute('data-popup-image') || link.getAttribute('href'));
   });
 })();
