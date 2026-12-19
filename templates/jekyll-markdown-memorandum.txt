@@ -43,6 +43,9 @@ TEXT POPUP
 3. LINK
 -----------------------------------------------------
 
+link interno:
+[post dedicato]({{ site.baseurl }}{% post_url 2026-12-09-chrome-to-brave_it %}){:target="_blank" rel="noopener"}
+
 [Testo del link](https://esempio.com)
 
 Per aprire in una nuova scheda:
