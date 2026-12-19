@@ -885,6 +885,23 @@ html[data-theme="light"] .post-card-category.post-card-category-digest:focus-vis
   margin: 2rem auto;
 }
 
+/* Images that change with the theme, left-aligned */
+.post-content img.theme-img {
+  margin: 0 0 1.5rem;
+}
+
+.post-content img.theme-img-light {
+  display: none;
+}
+
+html[data-theme="light"] .post-content img.theme-img-dark {
+  display: none;
+}
+
+html[data-theme="light"] .post-content img.theme-img-light {
+  display: block;
+}
+
 .section-title {
   font-size: clamp(1.75rem, 5vw, 2.75rem);
   font-weight: 700;
