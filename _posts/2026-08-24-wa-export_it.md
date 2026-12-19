@@ -83,3 +83,5 @@ in questo modo avremo offline, in formato HTML navigabile e con lo stile di una 
 [qui]({{ '/assets/files/WA-export/chat/example_it.html' | relative_url }}){:target="_blank"} una pagina d'esempio di come apparirà una chat dopo l'esportazione [non si tratta di un frammento di chat reale, dal momento che la diffusione non consensuale di tali dati configurerebbe un reato penale].
 
 ricordo che questa procedura è ancora un *work in progress*: alcuni elementi delle chat potrebbero non essere gestiti perfettamente, e lo script è in continua evoluzione. se qualcosa non funziona come previsto in un determinato caso specifico, il risultato potrebbe differire da quello mostrato nell'esempio.
+
+<div class="eof">/* ---------- end of file ---------- */</div>

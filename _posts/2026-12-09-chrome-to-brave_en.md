@@ -38,3 +38,5 @@ and if Brave's extra features or its controversial precedent raise doubts, there
 ## side note
 
 I still remember the early days when Chrome landed on Android, just after the old Android Market had become the Google Play Store. typing "Chrome" into the search bar to install the browser, the first result suggested was the ebook of *Burning Chrome*, William Gibson's collection of cyberpunk sci-fi short stories.
+
+<div class="eof">/* ---------- end of file ---------- */</div>

@@ -83,3 +83,5 @@ this way we'll have, offline, in browsable HTML format and styled like a bubble 
 [here]({{ '/assets/files/WA-export/chat/example_en.html' | relative_url }}){:target="_blank"} is a sample page showing what a chat will look like after the export [it's not a snippet of a real chat, since sharing that kind of data without consent would be a criminal offense].
 
 a reminder that this procedure is still a *work in progress*: some elements of the chats might not be handled perfectly, and the script is constantly evolving. if something doesn't work as expected in a particular case, the result might differ from the one shown in the example.
+
+<div class="eof">/* ---------- end of file ---------- */</div>

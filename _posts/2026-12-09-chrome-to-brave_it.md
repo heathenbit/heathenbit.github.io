@@ -38,3 +38,5 @@ e se le funzioni extra o il precedente controverso di Brave sollevano perplessit
 ## nota di colore
 
 ricordo ancora i primi tempi in cui Chrome arrivò su Android, quando il vecchio Android Market era appena diventato Google Play Store. inserendo la parola "Chrome" nella barra di ricerca per installare il browser, il primo risultato che veniva proposto era l'ebook de *La notte che bruciammo Chrome*, la raccolta di racconti sci-fi cyberpunk di William Gibson.
+
+<div class="eof">/* ---------- end of file ---------- */</div>

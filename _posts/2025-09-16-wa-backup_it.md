@@ -70,3 +70,5 @@ e questo è un passaggio fondamentale: l'installazione di Whatsapp sul telefono 
 una volta terminata la copia / download di tutti i file, possiamo installare Whatsapp e fare il primo avvio. inseriamo il numero di telefono collegato al backup fatto in precedenza e subito dopo ci verrà [proposto il ripristino]({{ '/assets/files/wa-backup/wa-restore.png' | relative_url }}){: .image-popup }.\\
 attenzione però: se sul telefono è configurato un account Google con un backup su GDrive, Whatsapp potrebbe proporci quello al posto del backup locale. per forzare il ripristino dal backup locale, prima di avviare Whatsapp possiamo rimuovere temporaneamente l'account Google dal telefono [Impostazioni > Account], e riaggiungerlo a ripristino completato.\\
 è importante ripristinare in questa fase. se cliccassimo su "skip", il backup non verrebbe ripristinato e al backup successivo quello esistente verrebbe sostituito da uno che contiene solo le chat ricevute da quel momento in poi.
+
+<div class="eof">/* ---------- end of file ---------- */</div>

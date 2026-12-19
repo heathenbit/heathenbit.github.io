@@ -70,3 +70,5 @@ and this is a crucial step: Whatsapp must be installed only after the structure 
 once all the files have been copied / downloaded, we can install Whatsapp and launch it for the first time. we enter the phone number linked to the backup we made earlier and right after that we'll be [offered the restore]({{ '/assets/files/wa-backup/wa-restore.png' | relative_url }}){: .image-popup }.\\
 one warning, though: if a Google account with a GDrive backup is set up on the phone, Whatsapp might offer us that one instead of the local backup. to force a restore from the local backup, before launching Whatsapp we can temporarily remove the Google account from the phone [Settings > Accounts], and add it back once the restore is done.\\
 it's important to restore at this stage. if we tapped "skip", the backup wouldn't be restored, and at the next backup the existing one would be replaced by one containing only the chats received from that moment on.
+
+<div class="eof">/* ---------- end of file ---------- */</div>
