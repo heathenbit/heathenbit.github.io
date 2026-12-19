@@ -18,7 +18,7 @@
 
 **HeathenBit** is a static site dedicated to cybersecurity, ethical UX/UI, free and open source software and digital sovereignty.
 
-Open tools, respectful interfaces, control in the hands of the user.
+open tools, respectful interfaces, control in the hands of the user.
 
 🔗 **[heathenbit.github.io](https://heathenbit.github.io/)**
 
