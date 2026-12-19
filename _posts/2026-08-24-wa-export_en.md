@@ -50,12 +50,14 @@ now I need to copy two more files into it:
 
 here's a graphic diagram of the final folder-structure:
 
+```text
 /WA-Export
 ├─ /Media
 ├─ legacy_emoji_map.json
 ├─ msgstore.db
 ├─ wa.db
 ├─ wa_chat_exporter.py
+```
 
 ## exporting a contact's chat
 
