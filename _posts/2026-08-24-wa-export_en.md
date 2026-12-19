@@ -48,6 +48,15 @@ now I need to copy two more files into it:
 - [this Python script]({{ '/assets/files/WA-export/wa_chat_exporter.py' | relative_url }}){:target="_blank"} [you obviously need [Python](https://www.python.org/downloads/){:target="_blank"} installed on your machine, and you need to add it to the [path](#){: .text-popup-link data-popup-text="to add Python to your environment variables on Windows, go to Control Panel > System > Advanced System Settings > Environment Variables, then edit the PATH variable and add Python's install path, for example C:\Python3x. make sure to restart the Command Prompt for the changes to take effect" } in the environment variables]
 - the [<span class="inline-path">.json</span> file]({{ '/assets/files/WA-export/legacy_emoji_map.json' | relative_url }}){:target="_blank"} with the emoji map
 
+here's a graphic diagram of the final folder-structure:
+
+/WA-Export
+├─ /Media
+├─ legacy_emoji_map.json
+├─ msgstore.db
+├─ wa.db
+├─ wa_chat_exporter.py
+
 ## exporting a contact's chat
 
 now we have everything we need to start the export.
