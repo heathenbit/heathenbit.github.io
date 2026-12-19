@@ -47,17 +47,17 @@ ricapitolando quindi, avrò una directory chiamata <span class="inline-path">WA-
 ora dovrò copiare al suo interno altri due file:
 
 - [questo script in Python]({{ '/assets/files/WA-export/wa_chat_exporter.py' | relative_url }}){:target="_blank"} [bisogna ovviamente avere [Python](https://www.python.org/downloads/){:target="_blank"} installato sulla propria macchina e aggiungerlo al [path](#){: .text-popup-link data-popup-text="per aggiungere Python alle variabili d'ambiente in Windows, vai su Pannello di controllo > Sistema > Impostazioni di sistema avanzate > Variabili d'ambiente, quindi modifica la variabile PATH aggiungendo il percorso di installazione di Python, ad esempio C:\Python3x. assicurati di riavviare il Prompt dei comandi per applicare le modifiche" } nelle variabili d'ambiente]
-- il [file <span class="inline-path">.json</span>]({{ '/assets/files/WA-export/legacy_emoji_map.json' | relative_url }}){:target="_blank"} con la mappa delle emoji
+- il [file <span class="inline-path">.json</span>]({{ '/assets/files/WA-export/legacy_emoji_map.json' | relative_url }}){:target="_blank"} con la mappa delle emoji [alcune sono mancanti; possono essere aggiunte editando il file e riesportando la chat qualora dovesse essere visualizzato al loro posto un codice alfanumerico]
 
 ecco uno schema grafico della struttura finale delle cartelle:
 
 ```text
 /WA-Export
-		  ├─ /Media
-		  ├─ legacy_emoji_map.json
-		  ├─ msgstore.db
-		  ├─ wa.db
-		  ├─ wa_chat_exporter.py
+	├─ /Media
+	├─ legacy_emoji_map.json
+	├─ msgstore.db
+	├─ wa.db
+	├─ wa_chat_exporter.py
 ```
 
 ## esportare la chat di un contatto
