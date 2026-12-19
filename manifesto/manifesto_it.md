@@ -9,6 +9,27 @@ categories: [manifesto]
 hide_manifesto_link: true
 ---
 
+<div class="manifesto-terminal">
+  <div class="terminal-window">
+    <div class="terminal-header">
+      <span class="terminal-title">heathen@bit:~</span>
+
+      <span class="terminal-controls" aria-hidden="true">
+        <span class="terminal-control terminal-control-minimize"></span>
+        <span class="terminal-control terminal-control-maximize"></span>
+        <span class="terminal-control terminal-control-close"></span>
+      </span>
+    </div>
+    <div class="terminal-body">
+<p class="terminal-text">il web è nato per essere di tutti. riprendersi una parte di quel controllo non è una mera battaglia ideologica: è una questione pratica di autonomia.</p>
+<p class="terminal-text">le regole sull'accesso alla rete sono sempre più rigide e le decisioni che contano arrivano dall'alto, spesso senza che nessuno ce le spieghi. capirle e trovare alternative più trasparenti e rispettose dei nostri dati personali è un lavoro lungo e faticoso, che richiede costanza e impegno.</p>
+<p class="terminal-text">ma è arrivato il momento di non lasciare ad altri la scelta su come gestire le nostre presenze digitali, solo per la comodità di un servizio: questo caldo cuscino morbidissimo nasconde insidie che abbiamo sottovalutato troppo a lungo.</p>
+<p class="terminal-text">serve un confronto collettivo aperto, fatto da persone comuni: discutere, informarsi, condividere scelte e margini di autonomia calibrati per ogni singolo utente.</p>
+<p class="terminal-text">questo spazio nasce per questo: è un punto di partenza e una fonte di informazione su temi che non possono più essere liquidati come &quot;roba da smanettoni&quot;.</p>
+    </div>
+  </div>
+</div>
+
 # la fragile idea di un internet libero
 
 internet e il web sono nati con un'idea precisa: mettere a disposizione di tutti uno spazio aperto, in cui chiunque potesse leggere, scrivere e condividere conoscenza senza chiedere il permesso a nessuno. era un progetto di apertura e decentralizzazione, pensato come strumento di democratizzazione di massa. lo stesso CERN, nel 1993, rese pubblico il software del web rinunciando ai propri diritti, affinché restasse un bene comune.\\
@@ -86,25 +107,4 @@ emanciparsi del tutto è irrealistico, irrazionale e con vibes da complottismo, 
 4. **informarsi, informare e discutere** con quante più persone possibile degli scenari che si aprirebbero se le regole di accesso a internet venissero davvero ristrette per legge: identità obbligatoria per aprire un account, installazioni consentite solo ad app registrate, interruzioni decise dall'alto. sono temi che oggi sembrano lontani o tecnici, ma <u>le leggi passano più facilmente quando se ne parla poco</u>, e parlarne prima è l'unico momento in cui si può ancora pesare sulle scelte.
 5. **cifrare** i dati e le comunicazioni, così che chi li ospita non possa leggerli. è una misura accessoria: da sola non risolve la dipendenza, ma protegge ciò che resta nei servizi che continuiamo a usare.
 
-<div class="manifesto-terminal">
-  <div class="terminal-window">
-    <div class="terminal-header">
-      <span class="terminal-title">heathen@bit:~</span>
-
-      <span class="terminal-controls" aria-hidden="true">
-        <span class="terminal-control terminal-control-minimize"></span>
-        <span class="terminal-control terminal-control-maximize"></span>
-        <span class="terminal-control terminal-control-close"></span>
-      </span>
-    </div>
-    <div class="terminal-body">
-<p class="terminal-text">MANIFESTO</p>
-<p class="terminal-text">il web è nato per essere di tutti. riprendersi una parte di quel controllo non è una mera battaglia ideologica: è una questione pratica di autonomia.</p>
-<p class="terminal-text">le regole sull'accesso alla rete sono sempre più rigide e le decisioni che contano arrivano dall'alto, spesso senza che nessuno ce le spieghi. capirle e trovare alternative più trasparenti e rispettose dei nostri dati personali è un lavoro lungo e faticoso, che richiede costanza e impegno.</p>
-<p class="terminal-text">ma è arrivato il momento di non lasciare ad altri la scelta su come gestire le nostre presenze digitali, solo per la comodità di un servizio: questo caldo cuscino morbidissimo nasconde insidie che abbiamo sottovalutato troppo a lungo.</p>
-<p class="terminal-text">serve un confronto collettivo aperto, fatto da persone comuni: discutere, informarsi, condividere scelte e margini di autonomia calibrati per ogni singolo utente</p>
-<p class="terminal-text">questo spazio nasce per questo: è un punto di partenza e una fonte di informazione su temi che non possono più essere liquidati come &quot;roba da smanettoni&quot;.</p>
-<p class="terminal-text"><br><br>/* ---------- end of file ---------- */</p>
-    </div>
-  </div>
-</div>
+<div class="manifesto-eof">/* ---------- end of file ---------- */</div>

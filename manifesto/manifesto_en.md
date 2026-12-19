@@ -9,6 +9,27 @@ categories: [manifesto]
 hide_manifesto_link: true
 ---
 
+<div class="manifesto-terminal">
+  <div class="terminal-window">
+    <div class="terminal-header">
+      <span class="terminal-title">heathen@bit:~</span>
+
+      <span class="terminal-controls" aria-hidden="true">
+        <span class="terminal-control terminal-control-minimize"></span>
+        <span class="terminal-control terminal-control-maximize"></span>
+        <span class="terminal-control terminal-control-close"></span>
+      </span>
+    </div>
+    <div class="terminal-body">
+<p class="terminal-text">the web was born to belong to everyone. taking back a part of that control is not a mere ideological battle: it's a practical question of autonomy.</p>
+<p class="terminal-text">the rules on access to the network are getting ever stricter, and the decisions that matter come from above, often without anyone explaining them to us. understanding them and finding alternatives that are more transparent and more respectful of our personal data is long, hard work, requiring consistency and commitment.</p>
+<p class="terminal-text">but the time has come to stop leaving it to others to decide how we manage our digital presences, just for the convenience of a service: this warm, super-soft cushion hides pitfalls that we have underestimated for too long now.</p>
+<p class="terminal-text">we need an open, collective conversation, carried out by ordinary people: discussing, getting informed, sharing choices and room for autonomy tailored to each individual user.</p>
+<p class="terminal-text">this space exists for this reason: it is a starting point and a source of information on topics that can no longer be dismissed as &quot;geek stuff&quot;.</p>
+    </div>
+  </div>
+</div>
+
 # the fragile idea of a free internet
 
 the internet and the web were born with a very precise idea: to give everyone an open space where anybody could read, write and share knowledge without asking anyone's permission. it was a project built on openness and decentralization, meant as a tool for mass democratization. CERN itself, back in 1993, put the web software into the public domain, giving up its rights so that it would stay a common good.\\
@@ -86,25 +107,4 @@ breaking free completely is unrealistic, irrational and gives off conspiracy-the
 4. **get informed, inform others and talk about it** with as many people as possible, about the scenarios that would open up if the rules for accessing the internet were really tightened by law: mandatory identity to open an account, installations allowed only for registered apps, shutdowns decided from above. these topics seem distant or technical today, but <u>laws pass more easily when they're hardly talked about</u>, and talking about them beforehand is the only moment when you can still weigh on the choices.
 5. **encrypt** your data and communications, so that whoever hosts them can't read them. it's a secondary measure: on its own it doesn't solve dependence, but it protects what remains on the services we keep using.
 
-<div class="manifesto-terminal">
-  <div class="terminal-window">
-    <div class="terminal-header">
-      <span class="terminal-title">heathen@bit:~</span>
-
-      <span class="terminal-controls" aria-hidden="true">
-        <span class="terminal-control terminal-control-minimize"></span>
-        <span class="terminal-control terminal-control-maximize"></span>
-        <span class="terminal-control terminal-control-close"></span>
-      </span>
-    </div>
-    <div class="terminal-body">
-<p class="terminal-text">MANIFESTO</p>
-<p class="terminal-text">the web was born to belong to everyone. taking back a part of that control is not a mere ideological battle: it's a practical question of autonomy.</p>
-<p class="terminal-text">the rules on access to the network are getting ever stricter, and the decisions that matter come from above, often without anyone explaining them to us. understanding them and finding alternatives that are more transparent and more respectful of our personal data is long, hard work, requiring consistency and commitment.</p>
-<p class="terminal-text">but the time has come to stop leaving it to others to decide how we manage our digital presences, just for the convenience of a service: this warm, super-soft cushion hides pitfalls that we have underestimated for too long now.</p>
-<p class="terminal-text">we need an open, collective conversation, carried out by ordinary people: discussing, getting informed, sharing choices and room for autonomy tailored to each individual user.</p>
-<p class="terminal-text">this space exists for this reason: it is a starting point and a source of information on topics that can no longer be dismissed as &quot;geek stuff&quot;.</p>
-<p class="terminal-text"><br><br>/* ---------- end of file ---------- */</p>
-    </div>
-  </div>
-</div>
+<div class="manifesto-eof">/* ---------- end of file ---------- */</div>
