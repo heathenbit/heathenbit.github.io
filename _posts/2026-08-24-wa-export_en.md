@@ -52,7 +52,7 @@ here's a graphic diagram of the final folder-structure:
 
 ```text
 /WA-Export
-	├─ /Media
+	├─ /Media [and all subfolders within]
 	├─ legacy_emoji_map.json
 	├─ msgstore.db
 	├─ wa.db

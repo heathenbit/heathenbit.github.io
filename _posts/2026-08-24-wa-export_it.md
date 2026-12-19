@@ -53,7 +53,7 @@ ecco uno schema grafico della struttura finale delle cartelle:
 
 ```text
 /WA-Export
-	├─ /Media
+	├─ /Media [e tutte le sue sottodirectory]
 	├─ legacy_emoji_map.json
 	├─ msgstore.db
 	├─ wa.db
