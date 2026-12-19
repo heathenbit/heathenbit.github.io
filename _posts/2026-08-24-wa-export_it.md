@@ -53,11 +53,11 @@ ecco uno schema grafico della struttura finale delle cartelle:
 
 ```text
 /WA-Export
-├─ /Media
-├─ legacy_emoji_map.json
-├─ msgstore.db
-├─ wa.db
-├─ wa_chat_exporter.py
+		  ├─ /Media
+		  ├─ legacy_emoji_map.json
+		  ├─ msgstore.db
+		  ├─ wa.db
+		  ├─ wa_chat_exporter.py
 ```
 
 ## esportare la chat di un contatto
