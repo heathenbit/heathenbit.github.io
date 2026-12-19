@@ -107,4 +107,4 @@ breaking free completely is unrealistic, irrational and gives off conspiracy-the
 4. **get informed, inform others and talk about it** with as many people as possible, about the scenarios that would open up if the rules for accessing the internet were really tightened by law: mandatory identity to open an account, installations allowed only for registered apps, shutdowns decided from above. these topics seem distant or technical today, but <u>laws pass more easily when they're hardly talked about</u>, and talking about them beforehand is the only moment when you can still weigh on the choices.
 5. **encrypt** your data and communications, so that whoever hosts them can't read them. it's a secondary measure: on its own it doesn't solve dependence, but it protects what remains on the services we keep using.
 
-<div class="manifesto-eof">/* ---------- end of file ---------- */</div>
+<div class="eof">/* ---------- end of file ---------- */</div>

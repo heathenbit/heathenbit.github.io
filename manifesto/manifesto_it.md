@@ -107,4 +107,4 @@ emanciparsi del tutto è irrealistico, irrazionale e con vibes da complottismo, 
 4. **informarsi, informare e discutere** con quante più persone possibile degli scenari che si aprirebbero se le regole di accesso a internet venissero davvero ristrette per legge: identità obbligatoria per aprire un account, installazioni consentite solo ad app registrate, interruzioni decise dall'alto. sono temi che oggi sembrano lontani o tecnici, ma <u>le leggi passano più facilmente quando se ne parla poco</u>, e parlarne prima è l'unico momento in cui si può ancora pesare sulle scelte.
 5. **cifrare** i dati e le comunicazioni, così che chi li ospita non possa leggerli. è una misura accessoria: da sola non risolve la dipendenza, ma protegge ciò che resta nei servizi che continuiamo a usare.
 
-<div class="manifesto-eof">/* ---------- end of file ---------- */</div>
+<div class="eof">/* ---------- end of file ---------- */</div>
