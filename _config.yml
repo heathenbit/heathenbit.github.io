@@ -11,6 +11,7 @@ baseurl: ""
 
 markdown: kramdown
 permalink: /articles/:year/:month/:day/:title/
+timezone: Europe/Rome
 
 defaults:
   - scope:
