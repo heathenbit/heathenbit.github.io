@@ -20,3 +20,5 @@ this way:
 
 I'm writing this post mostly because I lost a good few dozen minutes figuring out how to do it. instinctively, I kept generating an app-specific password from a different path, namely `https://manager.infomaniak.com/` -> App password, and I kept getting a login error [both on thunderbird and on the other clients I was testing].\\
 this page exists mainly for that reason: a personal *notepad*, always within reach, where I can look up useful info about my own specific setups.
+
+<div class="eof">/* ---------- end of file ---------- */</div>

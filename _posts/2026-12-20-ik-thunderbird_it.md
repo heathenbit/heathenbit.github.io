@@ -20,3 +20,5 @@ in questo modo:
 
 scrivo questo post più che altro perché ho perso diverse decine di minuti per capire come fare, dal momento che intuitivamente io andavo a generare una password specifica per la mia app da un percorso diverso, ovvero da `https://manager.infomaniak.com/` -> Password dell'applicazione, e mi ritrovavo costantemente con un errore di login [sia su thunderbird che su altri client che stavo testando per accedere].\\
 questa pagina nasce principalmente per questo motivo: un blocco note personale, sempre accessibile, dove andare a ricercare per me stesso informazioni utili alle mie configurazioni specifiche.
+
+<div class="eof">/* ---------- end of file ---------- */</div>
