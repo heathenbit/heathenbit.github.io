@@ -9,7 +9,7 @@ categories: [email, infomaniak, de-google]
 
 ## Setting up Infomaniak email on third-party clients
 
-as part of my usual slow, clunky, convoluted and thoroughly exhausting journey to break free from big tech, some time ago I decided to move my *official* email account [name.surname@outlook.com](mailto:name.surname@outlook.com) [which I opened years ago only because someone with my same name had beaten me to it on gmail.. though these days that's no longer a big deal] to a provider outside US jurisdiction.\\
+as part of my usual slow, clunky, convoluted and thoroughly exhausting journey to break free from big tech, some time ago I decided to move my *official* email account `name.surname@outlook.com` [which I opened years ago only because someone with my same name had beaten me to it on gmail.. though these days that's no longer a big deal] to a provider outside US jurisdiction.\\
 I ended up picking infomaniak, a *pimped-up* email service that comes with calendar, contacts, cloud storage and so on, all under Swiss jurisdiction.\\
 unlike other options with stronger security and encryption layers, like proton, aster or atomicmail [just to name a few], I needed an address I could set up for free and without too much hassle on third-party mail clients [like thunderbird] via IMAP.\\
 to do that you have to create a dedicated app password, since the master password of the account can't be used for this, for obvious security reasons.\\
