@@ -1,22 +1,22 @@
 ---
 layout: post
-title: "infomaniak mail e la configurazione con client email di terze parti"
+title: "infomaniak mail and setting it up with third-party email clients"
 lang: en
 ref: ik-thunderbird
 article: true
 categories: [email, infomaniak, de-google]
 ---
 
-## Configurazione di Infomaniak email su client di terze parti
+## Setting up Infomaniak email on third-party clients
 
-nel solito, lento, macchinoso, farraginoso ed estenuante processo di emancipazione dalle big tech, qualche tempo fa decisi di migrare il mio account di posta *istituzionale* nome.cognome@outlook.com [aperto anni fa solo perché un mio omonimo mi aveva già anticipato su gmail.. ma ad oggi questa cosa non rappresenta più un big deal] a un dominio fuori dalla giurisdizione US.\\
-decisi quindi di optare per infomaniak, un servizio di posta elettronica *pimped*, con annesso calendario, contatti, cloud storage, e via dicendo, con giurisdizione elvetica.\\
-a differenza di altre soluzioni con layer di sicurezza e cifratura maggiori, come proton, aster o atomicmail [tanto per citarne alcuni], mi serviva un indirizzo che potessi configurare gratis e senza troppi sbattimenti su client di posta di terze parti [come thunderbird] tramite protocollo IMAP.\\
-per farlo è necessario creare una spaecifica app-password, dal momento che la master password di accesso all'account non è utilizzabile per questioni, ovviamente, di sicurezza.\\
-per fare ciò, è necessario collegarsi alla pagina `https://config.infomaniak.com/` ed aggiungere da lì il proprio dispositivo sul quale sincronizzare la posta. tramite il wizard si può scegliere il nome da dare al dispositivo che si vuole configurare, come ad esempio *android - thunderbird*, oppure *PC - outlook* e automaticamente la pagina genererà una password specifica per la sincronizzazione delle email.\\
-in questo modo:
-1. la master password dell'account non viene salvata all'interno di alcun portachiavi di terze parti, potenzialmente esposto ad attacchi
-2. si può revocare l'accesso al singolo dispositivo / app recandosi nella console e rimuovendo le credenziali
+as part of my usual slow, clunky, convoluted and thoroughly exhausting journey to break free from big tech, some time ago I decided to move my *official* email account [name.surname@outlook.com](mailto:name.surname@outlook.com) [which I opened years ago only because someone with my same name had beaten me to it on gmail.. though these days that's no longer a big deal] to a provider outside US jurisdiction.\\
+I ended up picking infomaniak, a *pimped-up* email service that comes with calendar, contacts, cloud storage and so on, all under Swiss jurisdiction.\\
+unlike other options with stronger security and encryption layers, like proton, aster or atomicmail [just to name a few], I needed an address I could set up for free and without too much hassle on third-party mail clients [like thunderbird] via IMAP.\\
+to do that you have to create a dedicated app password, since the master password of the account can't be used for this, for obvious security reasons.\\
+to get one, head over to `https://config.infomaniak.com/` and add the device you want to sync your mail with. the wizard lets you pick a name for the device you're setting up, like *android - thunderbird* or *PC - outlook*, and the page will automatically generate a password made just for syncing your emails.\\
+this way:
+1. the account's master password never ends up in any third-party keychain, where it could potentially be exposed to attacks
+2. you can revoke access for a single device / app by going into the console and removing its credentials
 
-scrivo questo post più che altro perché ho perso diverse decine di minuti per capire come fare, dal momento che intuitivamente io andavo a generare una password specifica per la mia app da un percorso diverso, ovvero da `https://manager.infomaniak.com/` -> Password dell'applicazione, e mi ritrovavo costantemente con un errore di login [sia su thunderbird che su altri client che stavo testando per accedere].\\
-questa pagina nasce principalmente per questo motivo: un *blocco note* personale, sempre accessibile, dove andare a ricercare per me stesso informazioni utili alle mie configurazioni specifiche.
+I'm writing this post mostly because I lost a good few dozen minutes figuring out how to do it. instinctively, I kept generating an app-specific password from a different path, namely `https://manager.infomaniak.com/` -> App password, and I kept getting a login error [both on thunderbird and on the other clients I was testing].\\
+this page exists mainly for that reason: a personal *notepad*, always within reach, where I can look up useful info about my own specific setups.
