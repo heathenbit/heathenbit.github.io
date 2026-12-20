@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "infomaniak mail and setting it up with third-party email clients"
-lang: en
+lang: it
 ref: ik-thunderbird
 article: true
 categories: [email, infomaniak, de-google]
