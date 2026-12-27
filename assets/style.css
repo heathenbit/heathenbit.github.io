@@ -857,6 +857,16 @@ html[data-theme="light"] .post-card-category.post-card-category-digest:focus-vis
   color: var(--green);
 }
 
+/* Cyan text, same as the digest tag */
+.post-content .text-cyan {
+  color: var(--cyan);
+  text-shadow: 0 0 4px rgba(34, 211, 238, 0.10), 0 0 10px rgba(34, 211, 238, 0.10);
+}
+
+html[data-theme="light"] .post-content .text-cyan {
+  text-shadow: none;
+}
+
 .post-content a {
   color: var(--link);
 }

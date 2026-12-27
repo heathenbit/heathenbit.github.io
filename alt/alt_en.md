@@ -26,7 +26,7 @@ one premise: the goal isn't to live on Android with zero trace of Google. on a c
 
 - **one change at a time**: replacing browser, email client and keyboard in the same weekend is the fastest way to go right back to how things were. every change needs a few days to settle in.
 - **start from what's critical, even if it's inconvenient**: switching gallery is easy and improves little; switching email is tiring and improves a lot.
-- **keep the old account in parallel**: for a few months the Google account should stay active: to forward emails, to receive verification codes from services that haven't been updated yet, and to recover whatever you forgot. before anything else it's worth exporting your data with **Google Takeout** [mail in *mbox* format, contacts in *vCard*, calendars in *ics*, photos with metadata in *JSON*].
+- **keep the old account in parallel**: for a few times the Google account should stay active: to forward emails, to receive verification codes from services that haven't been updated yet, and to recover whatever you forgot. before anything else it's worth exporting your data with **Google Takeout** [mail in *mbox* format, contacts in *vCard*, calendars in *ics*, photos with metadata in *JSON*].
 
 ### for apps that still depend on Google Play Services
 
@@ -36,6 +36,7 @@ some apps [banks, transport, healthcare, public administration] won't work witho
 - android 15's **private space** and later versions offer something similar natively, but there's only one of them and it doesn't let you freeze individual apps. if you need two compartments you can combine private space and work profile.
 
 ## level 1: critical
+{: .text-cyan}
 
 whatever exposes the most data or conditions everything else. if I only had time for one section, it would be this one.
 
@@ -94,6 +95,7 @@ if your password manager lives in the same account you want to leave, you can't 
 - **Stratum**: Android-only 2FA authenticator, with no ads and no corporate ties. it works entirely offline: it asks for a single permission and doesn't need internet access. it supports TOTP, HOTP, mOTP and other formats, with encrypted backups, import from other apps, export at any time, password and biometric protection, service icons, categories and customizable density and colors. it also includes a Wear OS companion app that shows codes on your watch. it doesn't sync between devices via cloud. free, open source [GPL 3.0].
 
 ## level 2: important
+{: .text-cyan}
 
 high impact, but without the urgency of the previous block. it often means data piled up over years, so you can go about it more calmly.
 
@@ -151,6 +153,7 @@ honestly it's the hardest replacement to recommend: Google Maps combines cartogr
 - **Notesnook**: notes with a rich editor [tables, task lists, code, formulas, Markdown support], end-to-end and zero-knowledge encryption, sync across devices, app lock with PIN or fingerprint, a vault with a separate password for the most private notes [paid feature], linked notes and web clipper. the free plan has unlimited notes and devices, but only 50 MB of attachments a month. synced clients and server open source [GPLv3]; the self-hosted server and an independent security audit are still «planned». freemium.
 
 ## level 3: recommended
+{: .text-cyan}
 
 substantial improvements, but with less impact on your data. it's the ideal block once the previous ones have settled in.
 

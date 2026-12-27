@@ -26,7 +26,7 @@ una premessa: l'obiettivo non è vivere su Android senza alcuna traccia di Googl
 
 - **un cambiamento alla volta**: sostituire browser, client di posta elettronica e tastiera nello stesso weekend è il modo più rapido per tornare a tutto com'era prima. ogni cambio richiede qualche giorno di adattamento.
 - **partire da ciò che è critico, anche se è scomodo**: cambiare galleria è facile e migliora poco; cambiare posta è faticoso e migliora molto.
-- **tenere l'account vecchio in parallelo**: per qualche mese l'account Google deve restare attivo: per inoltrare le email, ricevere i codici di verifica dai servizi non ancora aggiornati e recuperare ciò che si è dimenticato. prima di tutto conviene esportare i dati con **Google Takeout** [posta in formato *mbox*, contatti in *vCard*, calendari in *ics*, foto con metadati in *JSON*].
+- **tenere l'account vecchio in parallelo**: per qualche tempo l'account Google deve restare attivo: per inoltrare le email, ricevere i codici di verifica dai servizi non ancora aggiornati e recuperare ciò che si è dimenticato. prima di tutto conviene esportare i dati con **Google Takeout** [posta in formato *mbox*, contatti in *vCard*, calendari in *ics*, foto con metadati in *JSON*].
 
 ### per le app che dipendono ancora da Google Play Services
 
@@ -36,6 +36,7 @@ alcune app [istituti di credito, trasporti, sanità, pubblica amministrazione] n
 - lo **spazio privato** di Android 15 e successivi offre qualcosa di simile in modo nativo, ma ne esiste uno solo e non consente di congelare le singole app. se servono due compartimenti si possono combinare spazio privato e profilo di lavoro.
 
 ## livello 1: critico
+{: .text-cyan}
 
 ciò che espone più dati o condiziona tutto il resto. se avessi tempo per una sola sezione, sarebbe questa.
 
@@ -94,6 +95,7 @@ se il gestore di password è nello stesso account che si vuole abbandonare, è i
 - **Stratum**: autenticatore 2FA solo per Android, senza pubblicità né legami aziendali. funziona interamente offline: richiede un solo permesso e non ha bisogno di accedere a internet. supporta TOTP, HOTP, mOTP e altri formati, con backup cifrati, importazione da altre app, esportazione in qualsiasi momento, protezione con password e biometria, icone dei servizi, categorie e personalizzazione di densità e colori. include anche un'app companion per Wear OS, che mostra i codici dall'orologio. non sincronizza tra dispositivi via cloud. gratuita, open source [GPL 3.0].
 
 ## livello 2: importante
+{: .text-cyan}
 
 impatto alto, ma senza l'urgenza del blocco precedente. spesso si tratta di dati accumulati in anni, quindi si può procedere con più calma.
 
@@ -151,6 +153,7 @@ onestamente è la sostituzione più difficile da consigliare: Google Maps combin
 - **Notesnook**: note con editor ricco [tabelle, liste di attività, codice, formule, supporto Markdown], cifratura end-to-end e zero-knowledge, sincronizzazione sui dispositivi, blocco dell'app con PIN o impronta, cassaforte con password separata per le note più riservate [feature a pagamento], note collegate tra loro e web clipper. il piano gratuito ha note e dispositivi illimitati, ma solo 50 MB di allegati al mese. client e server sincronizzati open source [GPLv3]; il server autoospitato e un audit di sicurezza indipendente sono ancora «in programma». freemium.
 
 ## livello 3: consigliato
+{: .text-cyan}
 
 miglioramenti sostanziali, ma con minore impatto sui dati. è il blocco ideale quando i precedenti si sono assestati.
 
