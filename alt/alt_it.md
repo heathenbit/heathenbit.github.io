@@ -129,7 +129,7 @@ le foto sono probabilmente il più grande volume di dati personali che consegnia
 
 **sostituisce:** Gboard.
 
-alla tastiera passa quasi tutto: password, messaggi, ricerche, indirizzi. Gboard elabora molto in locale, ma ha il permesso di rete e invia telemetria e dati d'uso a Google. una tastiera senza permesso di accedere a internet elimina il problema alla radice.
+dalla tastiera passa quasi tutto: password, messaggi, ricerche, indirizzi. Gboard elabora molto in locale, ma ha il permesso di rete e invia telemetria e dati d'uso a Google. una tastiera senza permesso di accedere a internet elimina il problema alla radice.
 
 - **Brams**: tastiera senza tracciamento, analytics, account né pubblicità, dichiarata come priva di codice per accedere a internet: la rete serve solo per scaricare i file delle lingue. 72 lingue con correzione e suggerimenti sul telefono, scrittura a scorrimento, dettatura vocale e traduzione offline, appunti e modalità in incognito. punta molto sull'estetica, con tasti 3D, suoni da tastiera meccanica, temi e luci RGB. progetto giovane [lanciato a settembre 2026]. gratuita, con acquisti in-app, codice chiuso.
 - **HeliBoard**: fork di OpenBoard, senza permesso di rete, con scrittura a scorrimento [serve una libreria da installare a parte], appunti, dizionari e molta personalizzazione. molto attivo [versione 4.1 uscita ad agosto 2026]. la scelta predefinita dell'autore. gratuita, open source.
