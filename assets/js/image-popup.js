@@ -36,9 +36,16 @@
   }
 
   document.addEventListener('click', function (e) {
-    var link = e.target.closest('.image-popup-link');
+    var link = e.target.closest('.image-popup, .image-popup-link');
     if (!link) return;
     e.preventDefault();
-    open(link.getAttribute('data-popup-image'));
+
+    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    var src =
+      (isLight && link.getAttribute('data-light')) ||
+      link.getAttribute('data-popup-image') ||
+      link.getAttribute('href');
+
+    open(src);
   });
 })();
