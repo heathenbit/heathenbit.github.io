@@ -57,7 +57,7 @@ questo è l'elenco dei servizi cloud supportati nativamente da Autosync:
 soprattutto gli ultimi protocolli consentono di impostare la sincronizzazione in maniera svincolata dai grandi player che invece sono all'inizio dell'elenco.\\
 una volta impostate le credenziali d'accesso al servizio scelto, dobbiamo riprodurre sul cloud la stessa gerarchia di directory/file presenti sul telefono. quindi creiamo sul cloud una directory chiamata `whatsapp_backup` e impostiamola in maniera tale che contenga al suo interno tutto ciò che è salvato dentro `/sdcard/Android/media/com.whatsapp`
 in questo modo avremo sul cloud il percorso `/whatsapp_backup/WhatsApp` che contiene i nostri file.\\
-ricordiamoci di impostare la sincronizzazione tramite Autosync in maniera che sia *upload mirror* [così che vengano sincronizzate anche le cancellazioni] e soprattutto non mettiamo la spunta sull'esclusione dei file nascosti o delle sottocartelle.
+ricordiamoci di impostare la sincronizzazione tramite [Autosync]({{ '/assets/files/wa-backup/autosync_dark.png' | relative_url }}){: .image-popup data-light="{{ '/assets/files/wa-backup/autosync_light.png' | relative_url }}" } in maniera che sia upload mirror [così che vengano sincronizzate anche le cancellazioni] e soprattutto non mettiamo la spunta sull’esclusione dei file nascosti o delle sottocartelle.
 
 ## ripristinare il backup su un nuovo telefono
 
