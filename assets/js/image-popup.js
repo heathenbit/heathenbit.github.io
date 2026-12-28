@@ -4,8 +4,11 @@
   function build() {
     overlay = document.createElement('div');
     overlay.className = 'image-popup-overlay';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', 'Immagine / Image');
     overlay.innerHTML =
-      '<button type="button" class="image-popup-close" aria-label="Chiudi">&times;</button>' +
+      '<button type="button" class="image-popup-close" aria-label="Chiudi / Close">&times;</button>' +
       '<img class="image-popup-image" alt="">';
     document.body.appendChild(overlay);
     img = overlay.querySelector('.image-popup-image');
@@ -19,9 +22,10 @@
     });
   }
 
-  function open(src) {
+  function open(src, alt) {
     if (!overlay) build();
     img.src = src;
+    img.alt = alt || 'Immagine / Image';
     document.body.classList.add('image-popup-open');
     requestAnimationFrame(function () {
       overlay.classList.add('open');
@@ -32,7 +36,10 @@
     if (!overlay || !overlay.classList.contains('open')) return;
     overlay.classList.remove('open');
     document.body.classList.remove('image-popup-open');
-    setTimeout(function () { img.src = ''; }, 300);
+    setTimeout(function () {
+      img.src = '';
+      img.alt = '';
+    }, 300);
   }
 
   document.addEventListener('click', function (e) {
@@ -46,6 +53,6 @@
       link.getAttribute('data-popup-image') ||
       link.getAttribute('href');
 
-    open(src);
+    open(src, link.textContent.trim());
   });
 })();
