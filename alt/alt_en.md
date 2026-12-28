@@ -16,7 +16,7 @@ one premise: the goal isn't to live on Android with zero trace of Google. on a c
 
 ## why move away from Google [and the other GAFAM]
 
-- **the business model**: Google, Meta and, to a lesser extent, Amazon, Apple and Microsoft offer plenty of services for free, but they ask for something in return. until a while ago it might even have passed as a fair trade, back when profiling and tracking weren't so aggressive and invasive. today big tech is thirstier and thirstier for **metadata** [who writes to whom, when, from where and how often], and that information says far more than it seems.
+- **the business model**: Google, Meta and, to a lesser extent, Amazon, Apple and Microsoft offer plenty of services for free, but they ask for something in return. until a while ago it might even have passed as a fair trade, back when profiling and tracking weren't so aggressive and invasive. today big tech is thirstier and thirstier for **metadata** [who writes to whom, when, from where and how often, etc.], and that information says far more than it seems.
 - **concentration**: a single Google account can hold email, location history, photos, contacts, calendar, passwords, search history and payment methods. if that account gets blocked by mistake, breached, or its terms of use get changed unilaterally, the consequences can be heavy. spreading services across several providers costs some effort, but it's a risk-management trade-off that can't be put off anymore.
 - **jurisdiction**: big US tech companies are subject to the 2018 **CLOUD Act**, which lets US authorities demand data even when it's stored on European servers. GDPR adds a layer of protection, but doesn't cancel that obligation: that's why, among the alternatives, the home country of the company offering a service matters as much as encryption.
 - **an increasingly controlled Android**: **mandatory developer verification**. on certified devices, apps installed from Google Play and from the stores of participating manufacturers must come from a developer who has registered their identity with Google. direct APK installs and stores like F-Droid will have to go through ADB or the so-called **advanced flow** [developer options, reboot, 24-hour cooldown, re-authentication]. F-Droid and NewPipe have already said they won't register.
@@ -36,7 +36,7 @@ some apps [banks, transport, healthcare, public administration] won't work witho
 - android 15's **private space** and later versions offer something similar natively, but there's only one of them and it doesn't let you freeze individual apps. if you need two compartments you can combine private space and work profile.
 
 ## level 1: critical
-{: .text-cyan}
+{: .text-red}
 
 whatever exposes the most data or conditions everything else. if I only had time for one section, it would be this one.
 
@@ -95,7 +95,7 @@ if your password manager lives in the same account you want to leave, you can't 
 - **Stratum**: Android-only 2FA authenticator, with no ads and no corporate ties. it works entirely offline: it asks for a single permission and doesn't need internet access. it supports TOTP, HOTP, mOTP and other formats, with encrypted backups, import from other apps, export at any time, password and biometric protection, service icons, categories and customizable density and colors. it also includes a Wear OS companion app that shows codes on your watch. it doesn't sync between devices via cloud. free, open source [GPL 3.0].
 
 ## level 2: important
-{: .text-cyan}
+{: .text-orange}
 
 high impact, but without the urgency of the previous block. it often means data piled up over years, so you can go about it more calmly.
 

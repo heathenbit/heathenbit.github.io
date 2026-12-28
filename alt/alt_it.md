@@ -16,8 +16,8 @@ una premessa: l'obiettivo non è vivere su Android senza alcuna traccia di Googl
 
 ## perché allontanarsi da Google [e dagli altri GAFAM]
 
-- **il modello di business**: Google, Meta e, in misura minore, anche Amazon, Apple e Microsoft offrono diversi servizi in maniera gratuita, ma chiedono in cambio qualcosa che poteva anche rientrare in un'ottica di *equo scambio* fino a qualche tempo fa, quando la profilazione e il tracciamento degli utenti non erano così aggressivi e invasivi. ad oggi le big tech sono sempre più assetate di **metadati** [chi scrive a chi, quando, da dove e con quale frequenza], e queste informazioni dicono molto di più di quanto sembri.
-- **concentrazione**: un unico account Google può contenere posta elettronica, cronologia delle posizioni, foto, contatti, calendario, password, cronologia di ricerca e metodi di pagamento. se quell'account viene bloccato per errore, violato o cambiano unilateralmente le sue condizioni di utilizzo, le conseguenze possono essere pesanti. decentralizzare i servizi su più fornitori ha un costo di gestione, ma è un compromesso di gestione del rischio che non è più procrastinabile.
+- **il modello di business**: Google, Meta e, in misura minore, anche Amazon, Apple e Microsoft offrono diversi servizi in maniera gratuita, ma chiedono in cambio qualcosa che poteva anche rientrare in un'ottica di *equo scambio* fino a qualche tempo fa, quando la profilazione e il tracciamento degli utenti non erano così aggressivi e invasivi. ad oggi le big tech sono sempre più assetate di **metadati** [chi scrive a chi, quando, da dove e con quale frequenza, ecc.], e queste informazioni dicono molto di più di quanto sembri.
+- **concentrazione**: un unico account Google può contenere posta elettronica, cronologia delle posizioni, foto, contatti, calendario, password, cronologia di ricerca e metodi di pagamento. se quell'account viene bloccato per errore, violato o cambiano unilateralmente le sue condizioni di utilizzo, le conseguenze possono essere pesanti. decentralizzare i servizi su più fornitori ha un costo di manutenzione, ma è un compromesso di gestione del rischio che non è più procrastinabile.
 - **giurisdizione**: le grandi aziende tecnologiche statunitensi sono soggette al **CLOUD Act** del 2018, che permette alle autorità USA di pretendere dati anche se conservati su server europei. il GDPR aggiunge un livello di protezione, ma non annulla quell'obbligo: per questo, tra le alternative, il paese d'origine dell'azienda che offre un servizio conta quanto la cifratura dei dati.
 - **un Android sempre più controllato**: la **verifica obbligatoria degli sviluppatori**. sui dispositivi certificati le app installate da Google Play e dagli store dei produttori aderenti devono provenire da uno sviluppatore che abbia registrato la propria identità presso Google. le installazioni dirette di APK e store come F-Droid dovranno passare da ADB o dal cosiddetto **flusso avanzato** [opzioni sviluppatore, riavvio, cooldown di 24 ore, nuova autenticazione]. F-Droid e NewPipe hanno già dichiarato che non si registreranno.
 - **ridurre, non azzerare**: ci saranno app bancarie che richiedono **Play Integrity**, servizi pubblici presenti solo su Google Play e parenti che usano solo Whatsapp. la domanda utile non è «come elimino Google dalla mia vita digitale?», ma «quali dati smetto di consegnargli, e in che modo?».
@@ -36,7 +36,7 @@ alcune app [istituti di credito, trasporti, sanità, pubblica amministrazione] n
 - lo **spazio privato** di Android 15 e successivi offre qualcosa di simile in modo nativo, ma ne esiste uno solo e non consente di congelare le singole app. se servono due compartimenti si possono combinare spazio privato e profilo di lavoro.
 
 ## livello 1: critico
-{: .text-cyan}
+{: .text-red}
 
 ciò che espone più dati o condiziona tutto il resto. se avessi tempo per una sola sezione, sarebbe questa.
 
@@ -95,7 +95,7 @@ se il gestore di password è nello stesso account che si vuole abbandonare, è i
 - **Stratum**: autenticatore 2FA solo per Android, senza pubblicità né legami aziendali. funziona interamente offline: richiede un solo permesso e non ha bisogno di accedere a internet. supporta TOTP, HOTP, mOTP e altri formati, con backup cifrati, importazione da altre app, esportazione in qualsiasi momento, protezione con password e biometria, icone dei servizi, categorie e personalizzazione di densità e colori. include anche un'app companion per Wear OS, che mostra i codici dall'orologio. non sincronizza tra dispositivi via cloud. gratuita, open source [GPL 3.0].
 
 ## livello 2: importante
-{: .text-cyan}
+{: .text-orange}
 
 impatto alto, ma senza l'urgenza del blocco precedente. spesso si tratta di dati accumulati in anni, quindi si può procedere con più calma.
 
