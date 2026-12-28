@@ -58,6 +58,14 @@ html[data-theme="dark"] {
   --cyan: #22d3ee;
   --cyan-soft: #a5f3fc;
   --cyan-dim: #0e7490;
+  
+  --red: #ff5c5c;
+  --red-soft: #ffb3b3;
+  --red-dim: #8f1d1d;
+  
+  --orange: #ff9f43;
+  --orange-soft: #ffd1a1;
+  --orange-dim: #9a4f0a;
 
   --link: #a8ffc6;
   --link-hover: #eaffef;
@@ -96,6 +104,14 @@ html[data-theme="light"] {
   --cyan: #0891b2;
   --cyan-soft: #155e75;
   --cyan-dim: #cffafe;
+  
+  --red: #c62828;
+  --red-soft: #8e1b1b;
+  --red-dim: #fbd5d5;
+  
+  --orange: #b45309;
+  --orange-soft: #7c3a06;
+  --orange-dim: #fde4c8;
 
   --link: #1a7f37;
   --link-hover: #0f5c28;
