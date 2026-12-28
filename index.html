@@ -241,6 +241,7 @@
       const footerStayWoke = document.getElementById('footer-stay-woke');
       const terminal = document.getElementById('hero-terminal');
       const terminalText = document.getElementById('hero-terminal-text');
+      const terminalCursor = document.querySelector('.terminal-cursor');
 
       if (!titleText) return;
 
@@ -268,6 +269,10 @@
         clearTimeout(terminalTimer);
         terminalText.textContent = '';
 
+        if (terminalCursor) {
+          terminalCursor.classList.remove('hidden');
+        }
+
         let terminalIndex = 0;
 
         function type() {
@@ -275,6 +280,8 @@
             terminalText.textContent = message.slice(0, terminalIndex);
             terminalIndex++;
             terminalTimer = setTimeout(type, terminalSpeed);
+          } else if (terminalCursor) {
+            terminalCursor.classList.add('hidden');
           }
         }
 
