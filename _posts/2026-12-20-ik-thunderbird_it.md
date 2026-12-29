@@ -4,7 +4,7 @@ title: "infomaniak mail e la configurazione con client email di terze parti"
 lang: it
 ref: ik-thunderbird
 article: true
-categories: [email, infomaniak, de-google]
+categories: [email, infomaniak, de-gafam]
 ---
 
 ## Configurazione di Infomaniak email su client di terze parti

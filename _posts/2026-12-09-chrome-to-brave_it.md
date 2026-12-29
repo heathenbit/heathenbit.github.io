@@ -4,7 +4,7 @@ title: "da Google Chrome a Brave: costi e benefici"
 lang: it
 ref: chrome-to-brave
 article: true
-categories: [browser, privacy, de-google]
+categories: [browser, privacy, de-gafam]
 ---
 
 ![Google Chrome vs Brave]({{ '/assets/files/chrome-brave/chrome-brave.png' | relative_url }}){: style="width: 50%;"}

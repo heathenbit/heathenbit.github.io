@@ -5,7 +5,7 @@ lang: it
 ref: alt
 permalink: /alt_it.html
 article: true
-categories: [alternative]
+categories: [de-gafam]
 ---
 
 # Android senza Google: da dove cominciare
