@@ -5,7 +5,7 @@ lang: en
 ref: alt
 permalink: /alt_en.html
 article: true
-categories: [de-gafam]
+categories: [de-gafam, android]
 ---
 
 # Android without Google: where to start
