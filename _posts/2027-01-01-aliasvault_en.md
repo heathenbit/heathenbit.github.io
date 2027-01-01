@@ -4,7 +4,7 @@ title: "AliasVault: the password manager I chose"
 lang: en
 ref: aliasvault
 article: true
-categories: [alternative, de-gafam]
+categories: [de-gafam, android]
 ---
 
 ## my [almost] impenetrable circle

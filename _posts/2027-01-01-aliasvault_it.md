@@ -4,7 +4,7 @@ title: "AliasVault: il password manager che ho scelto"
 lang: it
 ref: aliasvault
 article: true
-categories: [alternative, de-gafam]
+categories: [de-gafam, android]
 ---
 
 ## il mio cerchio di [quasi] impenetrabilità
